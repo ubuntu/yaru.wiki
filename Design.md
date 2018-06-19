@@ -10,7 +10,7 @@ GtkSpinButton
 
 GtkRadioButton
 
-GtkRadioButton with  Image
+GtkRadioButton with Image
 
 GtkCheckButton
 
@@ -19,3 +19,20 @@ GtkSpinner
 GtkSwitch
 
 GtkScale
+
+______________
+
+GtkNotebook
+
+GtkTreeView
+
+GtkTextView
+
+GtkIconView
+
+GtkToolbar
+
+GtkListBox
+
+
+
