@@ -1,7 +1,21 @@
-Buttons
+GtkButton
 
-Toggle Buttons
+GtkToggleButton
 
-Radio Buttons
+GtkEntry
 
-Check Boxes
+"Combobox"+GtkEntry
+
+GtkSpinButton
+
+GtkRadioButton
+
+GtkRadioButton with  Image
+
+GtkCheckButton
+
+GtkSpinner
+
+GtkSwitch
+
+GtkScale
