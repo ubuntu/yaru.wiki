@@ -105,6 +105,7 @@
 ![Textview](https://i.imgur.com/hA47cUN.gif)
 
 ## GtkIconView
+![Iconview](https://i.imgur.com/nHE44Au.gif)
 
 ## GtkToolbar
 
