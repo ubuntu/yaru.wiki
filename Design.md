@@ -33,6 +33,7 @@
 ![Entry active](https://i.imgur.com/IrvFaWh.gif)
 
 ## GtkSpinButton
+![Spinbutton](https://i.imgur.com/zCO6KGb.png)
 
 ## GtkRadioButton
 
