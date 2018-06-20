@@ -60,6 +60,13 @@
 ![radioimgactive](https://i.imgur.com/5I3qPrc.gif)
 
 ## GtkCheckButton
+![Checkbtn](https://i.imgur.com/ADv5dZH.png)
+
+### Hover
+![chkbtnhover](https://i.imgur.com/jymPTbX.gif)
+
+### Active
+![chkbtnactive](https://i.imgur.com/B5ebkmR.gif)
 
 ## GtkSpinner
 
