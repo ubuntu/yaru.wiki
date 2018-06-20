@@ -69,6 +69,7 @@
 ![chkbtnactive](https://i.imgur.com/B5ebkmR.gif)
 
 ## GtkSpinner
+![Spinner](https://i.imgur.com/1ZmfQdZ.gif)
 
 ## GtkSwitch
 
