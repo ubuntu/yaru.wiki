@@ -80,6 +80,11 @@
 ![switchactive](https://i.imgur.com/ANyydz6.gif)
 
 ## GtkScale
+![Scale]([Imgur](https://i.imgur.com/oWoc2Zl.png))
+
+### Active
+![Scaleactive](https://i.imgur.com/Ztp9ZiT.gif)
+![Scaleprogress](https://i.imgur.com/ysfoIeE.gif)
 
 # Containers and Views
 
