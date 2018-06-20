@@ -34,6 +34,7 @@
 
 ## GtkSpinButton
 ![Spinbutton](https://i.imgur.com/zCO6KGb.png)
+![spinbutton horizontal](https://i.imgur.com/ng7RbXL.png)
 
 ## GtkRadioButton
 
