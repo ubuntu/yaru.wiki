@@ -73,6 +73,12 @@
 
 ## GtkSwitch
 
+### Hover
+![Switchhover](https://i.imgur.com/giV21uT.gif)
+
+### Active
+![switchactive](https://i.imgur.com/ANyydz6.gif)
+
 ## GtkScale
 
 # Containers and Views
