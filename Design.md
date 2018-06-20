@@ -24,7 +24,7 @@
 ![Toggle active hover](https://i.imgur.com/hZdB3Pb.gif)
 
 ## GtkEntry
-![Entry](https://i.imgur.com/YouL0V1.png)
+![Entry](https://i.imgur.com/Ea2RKKt.png)
 
 ## GtkSpinButton
 
