@@ -80,7 +80,7 @@
 ![switchactive](https://i.imgur.com/ANyydz6.gif)
 
 ## GtkScale
-![Scale]([Imgur](https://i.imgur.com/oWoc2Zl.png))
+![Scale](https://i.imgur.com/oWoc2Zl.png)
 
 ### Active
 ![Scaleactive](https://i.imgur.com/Ztp9ZiT.gif)
