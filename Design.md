@@ -36,6 +36,12 @@
 ![Spinbutton](https://i.imgur.com/zCO6KGb.png)
 ![spinbutton horizontal](https://i.imgur.com/ng7RbXL.png)
 
+### Hover
+![Spinbtnhover](https://i.imgur.com/jcPPGFQ.gif)
+
+### Active
+![Spinbtn active](https://i.imgur.com/MqCA2nY.gif)
+
 ## GtkRadioButton
 
 ## GtkRadioButton with Image
