@@ -20,7 +20,7 @@
 
 ## GtkScale
 
-## ______________
+# Containers and Views
 
 ## GtkNotebook
 
