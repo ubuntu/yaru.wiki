@@ -18,8 +18,10 @@
 ![Toggle hover](https://i.imgur.com/4iek6lX.gif)
 
 ### Active
+![Toggle Active](https://i.imgur.com/NVBKWSz.png)
 
 ### Active hover
+![Toggle active hover](https://i.imgur.com/hZdB3Pb.gif)
 
 ## GtkEntry
 
