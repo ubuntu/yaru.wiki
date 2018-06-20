@@ -1,5 +1,11 @@
 # Control  Elements
 
+## Menus
+![Menus](https://i.imgur.com/gHcRQ2w.gif)
+
+### Sub-Menus
+![Sub-Menus](https://i.imgur.com/7L6Gds4.gif)
+
 ## GtkButton
 
 ![Normal Buttons](https://i.imgur.com/rMsJeF1.png?1)
