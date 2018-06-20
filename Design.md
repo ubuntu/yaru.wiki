@@ -15,6 +15,7 @@
 ![normal toggle](https://i.imgur.com/6C6qSVu.png)
 
 ### Hover
+![Toggle hover](https://i.imgur.com/4iek6lX.gif)
 
 ### Active
 
