@@ -93,6 +93,7 @@
 ## GtkTreeView
 
 ## GtkTextView
+![Textview](https://i.imgur.com/hA47cUN.gif)
 
 ## GtkIconView
 
