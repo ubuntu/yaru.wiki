@@ -2,7 +2,7 @@
 
 ## GtkButton
 
-![](https://imgur.com/rMsJeF1)
+![Normal Buttons](https://i.imgur.com/rMsJeF1.png?1)
 
 
 ## GtkToggleButton
