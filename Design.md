@@ -24,8 +24,7 @@
 ![Toggle active hover](https://i.imgur.com/hZdB3Pb.gif)
 
 ## GtkEntry
-
-## "Combobox"+GtkEntry
+![Entry](https://i.imgur.com/YouL0V1.png)
 
 ## GtkSpinButton
 
