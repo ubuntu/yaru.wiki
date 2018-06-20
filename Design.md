@@ -5,7 +5,7 @@
 ![Normal Buttons](https://i.imgur.com/rMsJeF1.png?1)
 
 ### Hover
-![Normal hover](https://i.imgur.com/aZoJX7Q.gifv)
+![Normal hover](https://i.imgur.com/aZoJX7Q.gif)
 
 
 ## GtkToggleButton
