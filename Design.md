@@ -26,6 +26,12 @@
 ## GtkEntry
 ![Entry](https://i.imgur.com/Ea2RKKt.png)
 
+### Hover
+![Entry hover](https://i.imgur.com/Y5aFbE8.gif)
+
+### Active
+![Entry active](https://i.imgur.com/IrvFaWh.gif)
+
 ## GtkSpinButton
 
 ## GtkRadioButton
