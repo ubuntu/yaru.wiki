@@ -71,8 +71,6 @@ Skeuomorphism (i.e. three dimensional look) or not: that was one of the most dis
 ### Hover
 ![Radio hover](https://i.imgur.com/36nvt5r.gif)
 
-
-
 ## GtkRadioButton with Image
 ![Radioimg](https://i.imgur.com/2mp8I1A.png)
 
@@ -112,8 +110,10 @@ Skeuomorphism (i.e. three dimensional look) or not: that was one of the most dis
 # Containers and Views
 
 ## GtkNotebook
+![notebook](https://i.imgur.com/WPGekGv.gif)
 
 ## GtkTreeView
+![treeview](https://i.imgur.com/L1HtLgP.gif)
 
 ## GtkTextView
 ![Textview](https://i.imgur.com/hA47cUN.gif)
@@ -130,6 +130,7 @@ Skeuomorphism (i.e. three dimensional look) or not: that was one of the most dis
 ## Undershoots
 ![Undershoots](https://i.imgur.com/Xahwx7a.png)
 
-## Notifications
+## App Notifications
 ![Notifications](https://i.imgur.com/47XYwJ6.png)
 
+## GtkPopover
