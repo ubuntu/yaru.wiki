@@ -115,8 +115,6 @@ Skeuomorphism (i.e. three dimensional look) or flat: that was one of the most di
 ![Scaleactive](https://i.imgur.com/Ztp9ZiT.gif)
 ![Scaleprogress](https://i.imgur.com/ysfoIeE.gif)
 
-# Containers and Views
-
 ## GtkNotebook
 ![notebook](https://i.imgur.com/WPGekGv.gif)
 
@@ -134,8 +132,6 @@ Skeuomorphism (i.e. three dimensional look) or flat: that was one of the most di
 ## GtkListBox
 ![listbox](https://i.imgur.com/o6XGozR.gif)
 
-# Miscellaneous 
-
 ## Undershoots
 ![Undershoots](https://i.imgur.com/Xahwx7a.png)
 
@@ -148,3 +144,5 @@ Skeuomorphism (i.e. three dimensional look) or flat: that was one of the most di
 ## Infobars
 ![inforbar1](https://i.imgur.com/rvkxreo.gif)
 ![Infobar2](https://i.imgur.com/naqH1BR.gif)
+
+# GNOME-shell-theme
