@@ -10,7 +10,11 @@ Starting in [design discussions](https://community.ubuntu.com/t/mockups-new-desi
 - the [design concept by @luxamman](http://stefaneduardkrenn.com/finding-ubuntu/)
 
 
-# Control  Elements
+# Gtk-3-Theme
+
+![widgetfactorylight](https://i.imgur.com/h1nKYKi.png)
+
+![widgetfactorydark](https://i.imgur.com/jbzRIVz.png)
 
 ## Menus
 
