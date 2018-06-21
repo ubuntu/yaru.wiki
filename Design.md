@@ -126,6 +126,7 @@ Skeuomorphism (i.e. three dimensional look) or not: that was one of the most dis
 ## GtkToolbar
 
 ## GtkListBox
+![listbox](https://i.imgur.com/o6XGozR.gif)
 
 # Miscellaneous 
 
