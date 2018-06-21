@@ -1,6 +1,9 @@
 # The Start
 Starting in design discussions on the community hub, one of the more or less set portions of concentrated design extraction was the [color palette](http://colorpeek.com/#f7f7f7,cdcdcd,888888,666666,5d5d5d,3b3b3b,111111,e95420,762572,ed3146,3eb34f,19b6ee):
+
 ![Colors](https://user-images.githubusercontent.com/15329494/39931491-db78c370-553d-11e8-81a1-c5a85d29e32b.jpg)
+
+![colors](https://i.imgur.com/g9kx6zj.png)
 
 
 # Control  Elements
