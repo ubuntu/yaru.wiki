@@ -1,5 +1,5 @@
 # The Start
-Starting in [design discussions](https://community.ubuntu.com/t/mockups-new-design-discussions/1898) and [design mock-up threads](https://community.ubuntu.com/t/design-mockups-updates-designer-only/2053/) on the community hub, one of the more or less set portions of extracted design where
+Starting in [design discussions](https://community.ubuntu.com/t/mockups-new-design-discussions/1898) and [design mock-up threads](https://community.ubuntu.com/t/design-mockups-updates-designer-only/2053/) on the community hub, one of the more or less set portions of extracted design were
 - the [color palette](http://colorpeek.com/#f7f7f7,cdcdcd,888888,666666,5d5d5d,3b3b3b,111111,e95420,762572,ed3146,3eb34f,19b6ee) from 
  unity8 and/or ubuntu touch:
 
