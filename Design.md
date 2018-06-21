@@ -19,7 +19,7 @@ Starting in [design discussions](https://community.ubuntu.com/t/mockups-new-desi
 ## Menus
 
 The first focus when styling the menus was to receive a proper usability. So we added the same drop shadow, also known as box-shadow in the context of gtk3-theming, as we've added to the Gtk3Popovers. With this drop-shadow the visibility of the menus stays constantly at the same level - no matter upon which background they are rendered. 
-After logical consistency adaptions, like the border-radius of the four background edges, a very hot topic arose: the menu entries. Our first beautiful atempt to have no background padding at all at but using half-rounded edges for the first and the last menu-entry, failed due to technical limitations: a "bleeding" of the hover effect. and the complexity of childs in the menu hierarchy. Finally we've gone with the convenience and adapted the shape and the entries of our menu to commonly known solutions from popular software availible. 
+After logical consistency adaptions, like the border-radius of the four background edges, a very hot topic arose: the menu entries. Our first beautiful atempt to have no background padding at all but using half-rounded edges for the first and the last menu-entry, failed due to technical limitations: a "bleeding" of the hover effect. and the complexity of childs in the menu hierarchy. Finally we've gone with the convenience and adapted the shape and the entries of our menu to commonly known solutions from popular software availible. 
 
 ![Menus](https://i.imgur.com/gHcRQ2w.gif)
 
