@@ -134,6 +134,7 @@ Skeuomorphism (i.e. three dimensional look) or not: that was one of the most dis
 ![Notifications](https://i.imgur.com/47XYwJ6.png)
 
 ## GtkPopover
+![Popover](https://i.imgur.com/oupXnte.gif)
 
 ## Infobars
 ![inforbar1](https://i.imgur.com/rvkxreo.gif)
