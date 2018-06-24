@@ -132,7 +132,9 @@ Skeuomorphism (i.e. three dimensional look) or flat: that was one of the most di
 ## GtkListBox
 ![listbox](https://i.imgur.com/o6XGozR.gif)
 
-## Undershoots
+## Undershoots and overshoots
+These indicate whether there is content that can be scrolled to. We use a transparent inset shadows instead of the dashed lines that you see in Adwaita.
+
 ![Undershoots](https://i.imgur.com/Xahwx7a.png)
 
 ## App Notifications
