@@ -146,5 +146,3 @@ These indicate whether there is content that can be scrolled to. We use a transp
 ## Infobars
 ![inforbar1](https://i.imgur.com/rvkxreo.gif)
 ![Infobar2](https://i.imgur.com/naqH1BR.gif)
-
-# GNOME-shell-theme
