@@ -25,11 +25,13 @@ With ...
 and the classic ubuntu [orange](http://www.color-hex.com/color/f07746) we know from ambiance:
 ![Ambianceorange](https://i.imgur.com/EuDHLqN.png)
 
-## Unity8 colors and design ideas
+## The wish for something new
 
 Though the ambiance gtk theme brought the "Ubuntu feel" to the GNOME shell and the design ideas still work, in terms of usability, most of it's design metaphors started to look a bit antiquated. 
 
 Most popular user interfaces followed the general trend to utilize a rather flat surface and soft effects for buttons or other control elements, including [Unity8](https://www.youtube.com/watch?time_continue=120&v=QZ05o0RPwUQ).
+
+So a general wish arose to bring a fresh, modern and sharp look to Ubuntu.
 
 Thus a [call](https://community.ubuntu.com/t/call-for-participation-an-ubuntu-default-theme-lead-by-the-community) was made - to participate in the creation of the new default GTK3&GNOME Shell Theme for Ubuntu.
 
