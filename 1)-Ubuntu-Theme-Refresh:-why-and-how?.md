@@ -1,7 +1,10 @@
 # Why?
 
-Since eight years Ubuntu uses the ambiance gtk theme:
+Since eight years Ubuntu uses the ambiance theme:
+
+Ubuntu 10.04 with the ambiance theme:
 ![Ambiance1004](https://upload.wikimedia.org/wikipedia/commons/3/35/Ubuntu_10.04_LTS.png)
+Ubuntu 18.04 with the ambiance theme:
 ![Ambiance1804](https://news-cdn.softpedia.com/images/news2/ubuntu-18-04-lts-bionic-beaver-final-beta-released-available-for-download-now-520571-6.jpg)
 
 The base brown/grey/black [#3c3b37](http://www.color-hex.com/color/3c3b37)
