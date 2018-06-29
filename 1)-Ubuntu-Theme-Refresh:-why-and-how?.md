@@ -33,8 +33,12 @@ and the classic ubuntu [orange](http://www.color-hex.com/color/f07746) we know f
 ![Ambiance](https://i.imgur.com/q8VXs0M.png)
 
 Though the ambiance gtk theme brought the "Ubuntu feel" to the GNOME shell and the design ideas still work, in terms of usability, most of it's design metaphors started to look a bit antiquated.
-
+- The header bar uses a gradient
 ![Headerbar](https://i.imgur.com/GUyEcmX.png)
+- the buttons use a gradient and a very deep press effect
+
+
+
 
 Most popular user interfaces followed the general trend to utilize a rather flat surface and soft effects for buttons or other control elements, including [Unity8](https://www.youtube.com/watch?time_continue=120&v=QZ05o0RPwUQ).
 
