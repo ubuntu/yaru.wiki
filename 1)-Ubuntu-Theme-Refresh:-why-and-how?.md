@@ -10,7 +10,7 @@ Ubuntu 18.04 with the ambiance theme:
 The base brown/grey/black [#3c3b37](http://www.color-hex.com/color/3c3b37)
 ![Base](https://i.imgur.com/1wZOBu9.png)
 The classic ubuntu [orange](http://www.color-hex.com/color/f07746) we know from ambiance:
-https://i.imgur.com/EuDHLqN.png
+![Ambianceorange](https://i.imgur.com/EuDHLqN.png)
 
 
 # How?
