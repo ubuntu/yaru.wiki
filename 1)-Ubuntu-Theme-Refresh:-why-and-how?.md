@@ -25,6 +25,10 @@ With ...
 and the classic ubuntu [orange](http://www.color-hex.com/color/f07746) we know from ambiance:
 ![Ambianceorange](https://i.imgur.com/EuDHLqN.png)
 
+## Unity8 colors and design ideas
+
+Though the ambiance gtk theme brought the "Ubuntu feel" to the GNOME shell and the design ideas still work, in terms of usability, most of it's design metaphors started to look a bit antiquated. Most UI's followed the general trend to utilize a rather flat surface and soft effects for buttons or other control elements.
+
 # How?
 
 # The Beginning
