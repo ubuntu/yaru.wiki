@@ -2,15 +2,18 @@
 
 Since eight years Ubuntu uses the ambiance theme:
 
-Ubuntu 10.04 with the ambiance theme:
+Ubuntu 10.04 with the ambiance gtk theme and the humanity icon theme:
 ![Ambiance1004](https://upload.wikimedia.org/wikipedia/commons/3/35/Ubuntu_10.04_LTS.png)
-Ubuntu 18.04 with the ambiance theme:
+Ubuntu 18.04 with the ambiance gtk theme and the humanity icon theme:
 ![Ambiance1804](https://news-cdn.softpedia.com/images/news2/ubuntu-18-04-lts-bionic-beaver-final-beta-released-available-for-download-now-520571-6.jpg)
 
-The base brown/grey/black [#3c3b37](http://www.color-hex.com/color/3c3b37)
+Although the underlying gtk changed a lot, ambiance and the icon theme adapted to that. 
+With ... 
+
+... the base brown/grey/black [#3c3b37](http://www.color-hex.com/color/3c3b37)
 ![Base](https://i.imgur.com/1wZOBu9.png)
 
-The classic ubuntu [orange](http://www.color-hex.com/color/f07746) we know from ambiance:
+and the classic ubuntu [orange](http://www.color-hex.com/color/f07746) we know from ambiance:
 ![Ambianceorange](https://i.imgur.com/EuDHLqN.png)
 
 
