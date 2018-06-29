@@ -41,6 +41,7 @@ Though the ambiance gtk theme brought the "Ubuntu feel" to the GNOME shell and t
 - there are not many colors and orange is used for many things including selection of elements, text, radio buttons and checkboxes
 
 Most popular user interfaces followed the general trend to utilize a rather flat surface and soft effects for buttons or other control elements, including [Unity8](https://www.youtube.com/watch?time_continue=120&v=QZ05o0RPwUQ).
+![Googledrive](https://i.imgur.com/Gvdkq5W.gif)
 
 So a general wish in the community arose to bring a fresh, modern and sharp look to Ubuntu, probably because the community followed the long developed but sadly discontinued creation of Unity8 and it's very popular design ideas.
 
