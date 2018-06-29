@@ -17,9 +17,9 @@ Ubuntu 18.04 with the ambiance gtk theme and the humanity icon theme:
 ![Ambiance1804](https://news-cdn.softpedia.com/images/news2/ubuntu-18-04-lts-bionic-beaver-final-beta-released-available-for-download-now-520571-6.jpg)
 
 Although the underlying gtk changed a lot, ambiance and the icon theme adapted to that. 
-With ... 
+With
 
-... the base brown/grey/black [#3c3b37](http://www.color-hex.com/color/3c3b37)
+[the base dark color](http://www.color-hex.com/color/3c3b37)
 ![Base](https://i.imgur.com/1wZOBu9.png)
 
 and the classic ubuntu [orange](http://www.color-hex.com/color/f07746) we know from ambiance:
