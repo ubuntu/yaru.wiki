@@ -7,7 +7,7 @@
 ## Menus
 
 The first focus when styling the menus was to receive a proper usability. So we added the same drop shadow, also known as box-shadow in the context of gtk3-theming, as we've added to the Gtk3Popovers. With this drop-shadow the visibility of the menus stays constantly at the same level - no matter upon which background they are rendered. 
-After logical consistency adaptions, like the border-radius of the four background edges, a very hot topic arose: the menu entries. Our first beautiful atempt to have no background padding at all but using half-rounded edges for the first and the last menu-entry, failed due to technical limitations: a "bleeding" of the hover effect. and the complexity of childs in the menu hierarchy. Finally we've gone with the convenience and adapted the shape and the entries of our menu to commonly known solutions from popular software availible. 
+After logical consistency adaptations, like the border-radius of the four background edges, a very hot topic arose: the menu entries. Our first beautiful attempt to have no background padding at all but using half-rounded edges for the first and the last menu-entry, failed due to technical limitations: a "bleeding" of the hover effect. and the complexity of children in the menu hierarchy. Finally we've gone with the convenience and adapted the shape and the entries of our menu to commonly known solutions from popular software available. 
 
 ![Menus](https://i.imgur.com/gHcRQ2w.gif)
 
@@ -19,7 +19,7 @@ After logical consistency adaptions, like the border-radius of the four backgrou
 
 ## GtkButton
 
-Skeuomorphism (i.e. three dimensional look) or flat: that was one of the most discussed topics when styling the buttons. There were several atemps. From grey 3D buttons to white flat buttons. Yet we found a middle ground with a re-engineering of the Unity8 buttons. They start of as just a little bit leveled above the background. When hovering above the buttons they receive a little more shadow and thus the 3D-look strengthens a bit more. 
+[Skeuomorphism](https://en.wikipedia.org/wiki/Skeuomorph) (i.e. three dimensional look) or flat: that was one of the most discussed topics when styling the buttons and there were several iterations. From gray 3D buttons to white flat buttons. Yet we found a middle ground with a re-engineering of the Unity8 buttons. They start of as just a little bit leveled above the background. When hovering above the buttons they receive a little more shadow and thus the 3D-look strengthens a bit more. 
 
 ![Normal Buttons](https://i.imgur.com/rMsJeF1.png?1)
 
