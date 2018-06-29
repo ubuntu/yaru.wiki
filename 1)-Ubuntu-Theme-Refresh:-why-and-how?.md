@@ -19,11 +19,11 @@ Ubuntu 18.04 with the ambiance gtk theme and the humanity icon theme:
 Although the underlying gtk changed a lot, ambiance and the icon theme adapted to that. 
 With
 
-[the base dark color](http://www.color-hex.com/color/3c3b37)
+[the base dark color](http://www.color-hex.com/color/3c3b37) as a background color
 
 ![Base](https://i.imgur.com/1wZOBu9.png)
 
-and the classic ubuntu [orange](http://www.color-hex.com/color/f07746) we know from ambiance:
+and the classic ubuntu [orange](http://www.color-hex.com/color/f07746) we know from ambiance as an accent color
 ![Ambianceorange](https://i.imgur.com/EuDHLqN.png)
 
 ## The wish for something new
