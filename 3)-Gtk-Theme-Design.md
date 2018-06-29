@@ -135,4 +135,7 @@ These indicate whether there is content that can be scrolled to. We use a transp
 ![inforbar1](https://i.imgur.com/rvkxreo.gif)
 ![Infobar2](https://i.imgur.com/naqH1BR.gif)
 
+## Update notification badges
+![updates](https://i.imgur.com/npilp8Q.png)
+
 # Gtk-2-Theme
