@@ -3,7 +3,7 @@
 ## Back to GNOME
 
 Unlike Ubuntu's default applications - which stayed gtk based throughout the years - its desktop environment changed from the upstream gnome desktop environment to the canonical made unity desktop environment. 
-Yet since 17.10 Ubuntu is [back at GNOME](https://blog.ubuntu.com/2017/04/05/growing-ubuntu-for-cloud-and-iot-rather-than-phone-and-convergence) and with this change the wish arose to stay as close to the upstream GNOME DE as possible.
+Yet since 17.10 Ubuntu is [back at GNOME](https://blog.ubuntu.com/2017/04/05/growing-ubuntu-for-cloud-and-iot-rather-than-phone-and-convergence) and with this change the decision was made to stay as close to the upstream GNOME DE as possible.
 
 This decision was followed closely with the exception to include a customized dash-to-dock-gnome-extension, to utilize the popular features of the Ubuntu dock from unity7 and the user desire to include the popular black and orange color combination in form of the ambiance theme. The branding theme Ubuntu grown popular with.
 
