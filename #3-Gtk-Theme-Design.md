@@ -1,7 +1,10 @@
 # Gtk-3-Theme
 
-![widgetfactorylight](https://i.imgur.com/h1nKYKi.png)
+The Gtk-3-Theme is available in two color variants:
 
+- light
+![widgetfactorylight](https://i.imgur.com/h1nKYKi.png)
+- dark
 ![widgetfactorydark](https://i.imgur.com/jbzRIVz.png)
 
 ## Menus
