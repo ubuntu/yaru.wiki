@@ -37,6 +37,8 @@ Though the ambiance gtk theme brought the "Ubuntu feel" to the GNOME shell and t
 ![Headerbar](https://i.imgur.com/GUyEcmX.png)
 - the buttons use a gradient and a very deep press effect
 ![ambiancebuttons](https://i.imgur.com/ndQb4yS.png)
+- the colors look rather soft or "washed out"
+- there are not many colors and orange is used for many things including selection of elements, text, radio buttons and checkboxes
 
 Most popular user interfaces followed the general trend to utilize a rather flat surface and soft effects for buttons or other control elements, including [Unity8](https://www.youtube.com/watch?time_continue=120&v=QZ05o0RPwUQ).
 
