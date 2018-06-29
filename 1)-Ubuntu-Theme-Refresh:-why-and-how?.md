@@ -52,3 +52,4 @@ Starting in [design discussions](https://community.ubuntu.com/t/mockups-new-desi
 
 - the [design concept](http://ubuntu.luxam.at/) by **@luxamman** ([here](http://stefaneduardkrenn.com/finding-ubuntu/) the original study in German)
 
+The outcome of the design discussions and mock-up postings on he community hub can be looked at on the following pages.
