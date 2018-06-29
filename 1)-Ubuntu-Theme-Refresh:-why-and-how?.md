@@ -53,7 +53,6 @@ Thus a [call](https://community.ubuntu.com/t/call-for-participation-an-ubuntu-de
 
 # How?
 
-# The Beginning
 Starting in [design discussions](https://community.ubuntu.com/t/mockups-new-design-discussions/1898) and [design mock-up threads](https://community.ubuntu.com/t/design-mockups-updates-designer-only/2053/) on the community hub, one of the more or less set portions of extracted design were
 - the [color palette](http://colorpeek.com/#f7f7f7,cdcdcd,888888,666666,5d5d5d,3b3b3b,111111,e95420,762572,ed3146,3eb34f,19b6ee) from 
  unity8 and/or ubuntu touch:
@@ -63,6 +62,5 @@ Starting in [design discussions](https://community.ubuntu.com/t/mockups-new-desi
 ![colors](https://i.imgur.com/g9kx6zj.png)
 
 - the [design concept](http://ubuntu.luxam.at/) by **@luxamman** ([here](http://stefaneduardkrenn.com/finding-ubuntu/) the original study in German) which was mostly the blueprint for the GNOME shell theme
-
 
 The outcome of the design discussions and mock-up postings on he community hub can be looked at on the following pages.
