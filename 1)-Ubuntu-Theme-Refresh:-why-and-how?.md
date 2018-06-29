@@ -45,6 +45,7 @@ Most popular user interfaces followed the general trend to utilize a rather flat
 - The Google Drive UI which uses the new "material design 2":
 ![Googledrive](https://i.imgur.com/Gvdkq5W.gif)
 - Twitter
+![Twitter](https://i.imgur.com/lN0AptO.gif)
 - Android
 
 So a general wish in the community arose to bring a fresh, modern and sharp look to Ubuntu, probably because the community followed the long developed but sadly discontinued creation of Unity8 and it's very popular design ideas.
