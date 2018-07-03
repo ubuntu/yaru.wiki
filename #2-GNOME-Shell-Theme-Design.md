@@ -1,3 +1,5 @@
+Reminder to myself: use the default wallpaper in every screenshot!
+
 ## Dash
 
 ![Dash1](https://i.imgur.com/uT85Nwv.png)
