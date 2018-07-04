@@ -80,6 +80,10 @@ When you press the Ubuntu button or the keyboard shortcut super+A a grid of inst
 
 ![Message Tray](https://i.imgur.com/1c2d5UN.gif)
 
+### Popup-Sub-Menus
+
+![submenus](https://i.imgur.com/uTDd1Tu.gif)
+
 ## Application, Video input & workspace switchers
 
 ### App Switcher
