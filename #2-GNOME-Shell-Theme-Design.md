@@ -71,18 +71,21 @@ When you press the Ubuntu button or the keyboard shortcut super+A a grid of inst
 
 ![App Grid](https://i.imgur.com/kmnVYXU.png)
 
-
-
-
 ## Popups
+
+We styled the shell popups in the same color (Jet) as the maximized panel & dock. But we've added a slight (0.025) alpha to it to apply a bit fresh air into the GNOME shell. This look is also a little tribute to the look of Unity7 - which is good when one keeps in mind that many Ubuntu users started when Unity was the desktop environment. At the edges and in between elements we colored the border in a transparent, light grey to give the very dark popups a better contrast on dark backgrounds:
 
 ![Popups](https://i.imgur.com/l5jIvfo.png)
 
 ### Message tray & Calendar
 
+After clicking the current date in the middle of the top panel, a calendar and message tray pops up. This pop-up brings some more functionality as it also includes a calendar. We reduced the initial orange here a bit, by working with an orange border rather than an orange full "squircle". The hover effect follow the global hover effect which is a medium gray.
+
 ![Message Tray](https://i.imgur.com/1c2d5UN.gif)
 
 ### Popup-Sub-Menus
+
+This was (surprisingly) a rather hot topic! In the end we've gone with this version. After clicking one of the elements with a > arrow indicator a sub-menu is being displayed inside the pop-up. It is colored in a slightly lighter, yet still transparent, jet. 
 
 ![submenus](https://i.imgur.com/uTDd1Tu.gif)
 
@@ -113,6 +116,3 @@ When you press the Ubuntu button or the keyboard shortcut super+A a grid of inst
 ## Notifications
 
 ![Notifications](https://i.imgur.com/d2851YB.png)
-
-
-
