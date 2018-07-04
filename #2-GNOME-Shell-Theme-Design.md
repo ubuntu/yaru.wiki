@@ -13,7 +13,11 @@ The accent colors we use are
 
 - a special green which is only used as a success or notification color
 
+![Green](https://i.imgur.com/yZ3Je7S.png)
+
 - a special light blue in which progresses are colored
+
+![blue](https://i.imgur.com/Ou85ool.png)
 
 ## Dock & Panel
 
@@ -30,11 +34,7 @@ When a window is maximized or attached to a screen edge, the dock and panel lose
 
 ### Notification badges
 
-The ubuntu dock displays unread notifications (and its count) on the corresponding app icon with a overlaying badge. We colored this badge in the ubuntu success color: 
-
-![Green](https://i.imgur.com/yZ3Je7S.png)
-
-We also added a slight border and a subtle drop shadow to differentiate the two layers from each other (badge and icon).
+The ubuntu dock displays unread notifications (and its count) on the corresponding app icon with a overlaying badge. We colored this badge in the ubuntu success color. We also added a slight border and a subtle drop shadow to differentiate the two layers from each other (badge and icon).
 
 ![Notification Badges](https://i.imgur.com/ywLNdg7.png)
 
