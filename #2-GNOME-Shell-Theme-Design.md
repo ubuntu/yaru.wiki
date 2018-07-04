@@ -24,6 +24,10 @@ Reminder to myself: use the default wallpaper in every screenshot!
 
 ![Maxed](https://i.imgur.com/NBNrs5X.png)
 
+### Notification badges
+
+![Notification Badges](https://i.imgur.com/ywLNdg7.png)
+
 ## Popups
 
 ![Popups](https://i.imgur.com/l5jIvfo.png)
