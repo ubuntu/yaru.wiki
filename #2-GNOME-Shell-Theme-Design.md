@@ -91,15 +91,17 @@ This was (surprisingly) a rather hot topic! In the end we've gone with this vers
 
 ## Application, Video input & workspace switchers
 
-### App Switcher
+These three overlays can be toggled by certain keyboard shortcuts. We themed all like the shell pop-ups: Jet-colored, a super soft transparency, and with the transparent light grey border. The currently selected element is highlighted with the global light grey.
+
+- App Switcher (Alt + tab)
 
 ![App Switcher](https://i.imgur.com/7iSfPJ5.gif)
 
-### Workspace Switcher
+- Workspace Switcher (ctrl+alt+arrow-up/down)
 
 ![Workspace switcher](https://i.imgur.com/smZEgI4.gif)
 
-### Video Input switcher
+- Video Input switcher (super+P)
 
 ![Videoinputswitcher](https://i.imgur.com/9CKTlgz.gif)
 
