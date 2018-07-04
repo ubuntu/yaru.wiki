@@ -107,14 +107,20 @@ These three overlays can be toggled by certain keyboard shortcuts. We themed all
 
 ## OSDs
 
+On screen displays pop-up for certain keyboard shortcuts, too. These OSDs are styled as the panel pop-ups and the switcher pop-ups. We tried to color these white but ended up with the dark version, because the contrast is better on most (not all) applications. All progress bars are covered in the globally defined, light blue we use for progress and activities:
+
 ![OSDs](https://i.imgur.com/AsxpoCO.gif)
 
-## Dialogs
+## Dialogues
+
+Dialogues have the advantage of receiving the dark, radial gradient that is also being applied to the dash. Thus, they have a great contrast when they are either colored light or dark. We've chosen the light version since the most common dialogue - the logout dialogue - receives a fresh and friendly look. 
 
 ![Dialogs](https://i.imgur.com/57cHY1v.png)
 
 ![Sound Switcher](https://i.imgur.com/urxZ11d.gif)
 
 ## Notifications
+
+Since our GTK-theme uses a dark header bar and a light application window we have end up with a dark header bar attached closely to the dark GNOME shell panel. That's why dark notifications had a very bad contrast in this circumstances. So we adapted styled the notifications in the same light and fresh look as we've styled the dialogues:
 
 ![Notifications](https://i.imgur.com/d2851YB.png)
