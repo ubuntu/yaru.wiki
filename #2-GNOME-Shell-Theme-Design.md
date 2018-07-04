@@ -71,6 +71,10 @@ You can position one of the window thumbnails of the overview onto the workspace
 
 ![Popups](https://i.imgur.com/l5jIvfo.png)
 
+### Message tray & Calendar
+
+![Message Tray](https://i.imgur.com/CHMqiLg.gif)
+
 ## Dialogs
 
 ![Dialogs](https://i.imgur.com/57cHY1v.png)
@@ -95,6 +99,3 @@ You can position one of the window thumbnails of the overview onto the workspace
 
 ![OSDs](https://i.imgur.com/AsxpoCO.gif)
 
-## Message tray & Calendar
-
-![Message Tray](https://i.imgur.com/CHMqiLg.gif)
