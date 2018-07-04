@@ -32,9 +32,10 @@ When a window is maximized or attached to a screen edge, the dock and panel lose
 
 ![Maxed](https://i.imgur.com/NBNrs5X.png)
 
-### Notification badges
+### Notification badges, active application and running windows indication
 
 The ubuntu dock displays unread notifications (and its count) on the corresponding app icon with a overlaying badge. We colored this badge in the ubuntu success color. We also added a slight border and a subtle drop shadow to differentiate the two layers from each other (badge and icon).
+Each Ubuntu-orange dot symbolizes the amount of opened windows of this application. The transparent white background indicates the currently active (foreground) application:
 
 ![Notification Badges](https://i.imgur.com/ywLNdg7.png)
 
