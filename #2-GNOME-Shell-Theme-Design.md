@@ -89,6 +89,10 @@ When you press the Ubuntu button or the keyboard shortcut super+A a grid of inst
 
 ![Workspace switcher](https://i.imgur.com/smZEgI4.gif)
 
+### Video Input switcher
+
+![Videoinputswitcher](https://i.imgur.com/9CKTlgz.gif)
+
 ## OSDs
 
 ![OSDs](https://i.imgur.com/AsxpoCO.gif)
