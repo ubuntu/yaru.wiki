@@ -9,6 +9,8 @@ The accent colors we use are
 
 - the new Ubuntu orange
 
+![Orange](https://i.imgur.com/eBeT7hv.png)
+
 - a special green which is only used as a success or notification color
 
 - a special light blue in which progresses are colored
