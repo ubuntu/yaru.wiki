@@ -14,7 +14,7 @@ Reminder to myself: use the default wallpaper in every screenshot!
 
 ## Popups
 
-![Popups](https://i.imgur.com/il6ZasW.png)
+![Popups](https://i.imgur.com/l5jIvfo.png)
 
 ## Dialogs
 
