@@ -2,19 +2,27 @@ Reminder to myself: use the default wallpaper in every screenshot!
 
 ## Dash
 
+### Activities
+
 ![Dash1](https://i.imgur.com/hC98wNU.png)
 
 ![Dash2](https://i.imgur.com/cLMZnPo.png)
 
 ![Dash3](https://i.imgur.com/5TJyrlU.png
 
-## App Grid
+### App Grid
 
 ![App Grid](https://i.imgur.com/kmnVYXU.png)
 
 ## Dock & Panel
 
+### Not maximized
+
 ![Dock & Panel](https://i.imgur.com/Gh6YHbX.png)
+
+### Maximized Window
+
+![Maxed](https://i.imgur.com/NBNrs5X.png)
 
 ## Popups
 
