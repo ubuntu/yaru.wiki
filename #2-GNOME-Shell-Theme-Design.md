@@ -34,7 +34,7 @@ GNOME has an awesome way of zooming out of the application you use and enter an 
 
 ### Activities
 
-This is an overview which shows all opened applications in the current workspace as thumbnails, but you can also type right away to enter the search result state. Panel and dock keep the transparency but a dark gradient is added upon the whole screen. When you hover above one of the window thumbnails, a medium sized border, colored in a transparent, milky grey, and an ubuntu-orange colored close button appears, with which you can (obviously) close the application:
+This is an overview which shows all opened applications in the current workspace as thumbnails, but you can also type right away to enter the search result state. Panel and dock keep their transparency but a dark gradient is added upon the whole screen. When you hover above one of the window thumbnails, a medium sized border, colored in a transparent, milky grey, and an ubuntu-orange colored close button appears, with which you can (obviously) close the application:
 
 ![Dash1](https://i.imgur.com/hC98wNU.png)
 
