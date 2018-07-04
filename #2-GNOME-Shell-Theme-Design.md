@@ -2,6 +2,16 @@ Reminder to myself: use the default wallpaper in every screenshot!
 
 ## Dash
 
+GNOME has some “state” / “presentation mode” called GNOME dash which includes the following things all merged together in one awesome space:
+
+- window thumbnail spread
+workspace panel were you can drag the window thumbnails onto
+search for applications and files
+This can be opened by either clicking the “activities” button in the upper left corner OR by just pressing the super key (windows key)
+
+- There is also an alternative version of this dash called application grid which you can either open by pressing super + A or by clicking the application grid icon in the ubuntu dock (if you are using the default ubuntu theme it’s that app grid icon which you prbly know from android or the ubuntu icon if you are using the communitheme)
+In this application grid you can also type just right away to search.
+
 ### Activities
 
 ![Dash1](https://i.imgur.com/hC98wNU.png)
