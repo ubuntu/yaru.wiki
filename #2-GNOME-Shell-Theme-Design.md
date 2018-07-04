@@ -57,7 +57,7 @@ When one hovers to the right edge of the screen the workspace panel fades in whi
 
 You can position one of the window thumbnails of the overview onto the workspace panel "via drag an drop". We didn't change anything here, since this is a functionality and out of our mission:
 
-![Dash3](https://i.imgur.com/5TJyrlU.png)
+![Dash3](https://i.imgur.com/c8dYut3.gif)
 
 ### Search results
 
