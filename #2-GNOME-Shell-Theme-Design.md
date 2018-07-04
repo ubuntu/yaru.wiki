@@ -1,5 +1,5 @@
-We continued to present the GNOME Shell in it's darkly, subtle and originally form made by the upstream designers who did a really great job. Yet we adapted the colors and assets to the ubuntu colors.
-We also added a good portion of transparency in all kind of places. The main background color we use for the shell is one of the main ubuntu colors called Jet:
+We continued to present the GNOME Shell in it's darkly, subtle and originally form made by the upstream designers who did a really great job. Yet we adapted the colors and assets to the ubuntu colors and design ideads from unity8 and unity7.
+Thus we also added a good portion of transparency in all kind of places. The main background color we use for the shell is one of the main ubuntu colors called Jet:
 
 ![Jet](https://i.imgur.com/jVay2db.png)
 
