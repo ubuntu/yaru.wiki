@@ -75,16 +75,6 @@ You can position one of the window thumbnails of the overview onto the workspace
 
 ![Message Tray](https://i.imgur.com/CHMqiLg.gif)
 
-## Dialogs
-
-![Dialogs](https://i.imgur.com/57cHY1v.png)
-
-![Sound Switcher](https://i.imgur.com/urxZ11d.gif)
-
-## Notifications
-
-![Notifications](https://i.imgur.com/d2851YB.png)
-
 ## Application, Video input & workspace switchers
 
 ### App Switcher
@@ -98,4 +88,16 @@ You can position one of the window thumbnails of the overview onto the workspace
 ## OSDs
 
 ![OSDs](https://i.imgur.com/AsxpoCO.gif)
+
+## Dialogs
+
+![Dialogs](https://i.imgur.com/57cHY1v.png)
+
+![Sound Switcher](https://i.imgur.com/urxZ11d.gif)
+
+## Notifications
+
+![Notifications](https://i.imgur.com/d2851YB.png)
+
+
 
