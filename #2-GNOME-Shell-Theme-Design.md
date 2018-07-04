@@ -18,6 +18,10 @@ When a window is maximized or attached to a screen edge, the dock and panel lose
 
 ### Notification badges
 
+The ubuntu dock displays unread notifications (and its count) on the corresponding app icon with a overlaying badge. We colored this badge in the ubuntu success color: 
+
+![Green](https://i.imgur.com/jVay2db.png)
+
 ![Notification Badges](https://i.imgur.com/ywLNdg7.png)
 
 ## Dash
