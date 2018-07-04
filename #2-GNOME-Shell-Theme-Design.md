@@ -22,7 +22,9 @@ Reminder to myself: use the default wallpaper in every screenshot!
 
 ## Dialogs
 
-![Dialogs](https://i.imgur.com/KmKVsJf.png)
+![Dialogs](https://i.imgur.com/57cHY1v.png)
+
+![Sound Switcher](https://i.imgur.com/urxZ11d.gif)
 
 ## Notifications
 
