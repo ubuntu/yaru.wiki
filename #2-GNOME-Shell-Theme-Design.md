@@ -22,6 +22,8 @@ The ubuntu dock displays unread notifications (and its count) on the correspondi
 
 ![Green](https://i.imgur.com/yZ3Je7S.png)
 
+We also added a slight border and a subtle drop shadow to differentiate the two layers from each other (badge and icon).
+
 ![Notification Badges](https://i.imgur.com/ywLNdg7.png)
 
 ## Dash
