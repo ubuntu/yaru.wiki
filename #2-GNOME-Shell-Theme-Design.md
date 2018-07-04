@@ -30,11 +30,11 @@ We also added a slight border and a subtle drop shadow to differentiate the two 
 
 ## Dash
 
-GNOME has an awesome way of zooming out of the application you use and enter an overview mode called GNOME dash which consists of three basic sub-states. We decided to give the dash and it's components the same level of transparency as the dock and panel have it their unmaximized window state
+GNOME has an awesome way of zooming out of the application you use and enter an overview mode called GNOME dash which consists of three basic sub-states.
 
 ### Activities
 
-This is an overview which shows all opened applications in the current workspace as thumbnails, but you can also type right away to enter the search result state.
+This is an overview which shows all opened applications in the current workspace as thumbnails, but you can also type right away to enter the search result state. Panel and dock keep the transparency but a dark gradient is added upon the whole screen:
 
 ![Dash1](https://i.imgur.com/hC98wNU.png)
 
