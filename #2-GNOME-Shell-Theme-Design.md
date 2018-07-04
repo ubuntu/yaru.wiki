@@ -58,13 +58,13 @@ You can position one of the window thumbnails of the overview onto the workspace
 
 ### Search results
 
-In any possible state of the dash you can just type to start a search. The search result is being displayed in this view. We did not change much here, despite the our colors and the addition of the panel&dock transparency to the search entry:
+In any possible state of the dash you can just type to start a search. The search result is being displayed in this view. We did not change much here, despite our colors and the addition of the panel&dock transparency to the search entry:
 
 ![search](https://i.imgur.com/vk8rUIl.png)
 
-- App Grid
+### App Grid
 
-When you press the Ubuntu button a grid of installed-application-icons appears. This has two stacks: recent and all which can be switched to with clicking the buttons in the bottom. What we've changed here, is the running application indicator. We changed this from a 3px underline to an even round Ubuntu-orange dot which is on par with the open window indicator in the dock:
+When you press the Ubuntu button or the keyboard shortcut super+A a grid of installed-application-icons appears. This has two stacks: "frequent" and "all" which can be switched to with clicking the buttons in the bottom. What we've changed here, is the running application indicator. We changed this from a 3px underline to an even round Ubuntu-orange dot which is on par with the open window indicator in the dock:
 
 ![App Grid](https://i.imgur.com/kmnVYXU.png)
 
