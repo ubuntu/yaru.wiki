@@ -121,6 +121,6 @@ Dialogues have the advantage of receiving the dark, radial gradient that is also
 
 ## Notifications
 
-Since our GTK-theme uses a dark header bar and a light application window we have end up with a dark header bar attached closely to the dark GNOME shell panel. That's why dark notifications had a very bad contrast in this circumstances. So we adapted styled the notifications in the same light and fresh look as we've styled the dialogues:
+Since our GTK-theme uses a dark header bar and a light application window we ended up with a dark header bar attached closely to the dark GNOME shell panel. That's why dark notifications had a very bad contrast in these circumstances. So we adapted styled the notifications in the same light and fresh look as we've styled the dialogues:
 
 ![Notifications](https://i.imgur.com/d2851YB.png)
