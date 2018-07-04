@@ -32,6 +32,14 @@ Reminder to myself: use the default wallpaper in every screenshot!
 
 ## Application, Video input & workspace switchers
 
+### App Switcher
+
+![App Switcher](https://i.imgur.com/7iSfPJ5.gif)
+
+### Workspace Switcher
+
+![Workspace switcher](https://i.imgur.com/smZEgI4.gif)
+
 ## OSD
 
 ## Entries
