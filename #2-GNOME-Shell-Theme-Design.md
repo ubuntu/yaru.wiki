@@ -67,13 +67,13 @@ In any possible state of the dash you can just type to start a search. The searc
 
 ### App Grid
 
-When you press the Ubuntu button or the keyboard shortcut super+A a grid of installed-application-icons appears. This has two stacks: "frequent" and "all" which can be switched to with clicking the buttons in the bottom. What we've changed here, is the running application indicator. We changed this from a 3px underline to an even round Ubuntu-orange dot which is on par with the open window indicator in the dock:
+When you press the Ubuntu button or the keyboard shortcut super**+**A a grid of installed-application-icons appears. This has two stacks: "Frequent" and "All" which can be switched to with clicking the buttons in the bottom. What we've changed here, is the running application indicator. We changed this from a 3px underline to an even round Ubuntu-orange dot which is on par with the open window indicator in the dock:
 
 ![App Grid](https://i.imgur.com/kmnVYXU.png)
 
 ## Popups
 
-We styled the shell popups in the same color (Jet) as the maximized panel & dock. But we've added a slight (0.025) alpha to it to apply a bit fresh air into the GNOME shell. This look is also a little tribute to the look of Unity7 - which is good when one keeps in mind that many Ubuntu users started when Unity was the desktop environment. At the edges and in between elements we colored the border in a transparent, light grey to give the very dark popups a better contrast on dark backgrounds:
+We styled the shell popups in the same color (Jet) as the maximized panel & dock. Due to technical constraints it wasn't possible for us to use blur, but we've added a slight (0.025) transparency to apply a bit fresh air into the GNOME shell.  This look is also a little tribute to the look of Unity7. At the edges and in between elements we colored the border in a transparent, light grey to give the very dark popups a better contrast on dark backgrounds:
 
 ![Popups](https://i.imgur.com/l5jIvfo.png)
 
@@ -85,7 +85,7 @@ After clicking the current date in the middle of the top panel, a calendar and m
 
 ### Popup-Sub-Menus
 
-This was (surprisingly) a rather hot topic! In the end we've gone with this version. After clicking one of the elements with a > arrow indicator a sub-menu is being displayed inside the pop-up. It is colored in a slightly lighter, yet still transparent, jet. 
+This was (surprisingly) a rather hot topic! In the end we've gone with this version. After clicking one of the elements with a > arrow indicator a sub-menu is being displayed inside the pop-up. It is colored in a slightly lighter, yet still transparent, jet. Popups have no shadow, which is a tradeoff we had to do to keep the boxpointers (little arrow).
 
 ![submenus](https://i.imgur.com/uTDd1Tu.gif)
 
@@ -121,6 +121,13 @@ Dialogues have the advantage of receiving the dark, radial gradient that is also
 
 ## Notifications
 
-Since our GTK-theme uses a dark header bar and a light application window we ended up with a dark header bar attached closely to the dark GNOME shell panel. That's why dark notifications had a very bad contrast in these circumstances. So we adapted styled the notifications in the same light and fresh look as we've styled the dialogues:
+Since we have a dark top panel in the shell and a dark headerbar in the window, dark notifications had a very bad contrast in these circumstances. So we styled the notifications in the same light and fresh look as we've styled the dialogues.
+
+Transparency added a modern look, but made the notifications cluttered and less eye grabbing, so used a solid white as background. Once blur is available, we will revisit this design.
+
+
+
+![USB](https://i.imgur.com/9W4umBJ.jpg)
+
 
 ![Notifications](https://i.imgur.com/d2851YB.png)
