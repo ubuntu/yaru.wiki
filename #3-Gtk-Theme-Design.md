@@ -1,5 +1,8 @@
 # Gtk-3-Theme
 
+The "Communitheme" is based on Adwaita-Theme code. We set ourselves the priority to keep our code as close to Adwaita's code as possible.
+One of the first pretty set ideas from the discussions on the hub where to use a similar mix of dark and light as the ambiance theme uses. Concrete: a dark header bar upon a light window. 
+
 The Gtk-3-Theme is available in two color variants:
 
 - light
