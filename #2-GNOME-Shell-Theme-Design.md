@@ -26,7 +26,7 @@ Reminder to myself: use the default wallpaper in every screenshot!
 
 ## Notifications
 
-![Notifications](https://i.imgur.com/0umNiky.png)
+![Notifications](https://i.imgur.com/d2851YB.png)
 
 ## Application, Video input & workspace switchers
 
