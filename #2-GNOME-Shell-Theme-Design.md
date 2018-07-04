@@ -2,11 +2,15 @@ Reminder to myself: use the default wallpaper in every screenshot!
 
 ## Dash
 
-![Dash1](https://i.imgur.com/uT85Nwv.png)
+![Dash1](https://i.imgur.com/hC98wNU.png)
 
-![Dash2](https://i.imgur.com/HlshWLJ.png)
+![Dash2](https://i.imgur.com/cLMZnPo.png)
 
-![Dash3](https://i.imgur.com/jAnNCRY.png)
+![Dash3](https://i.imgur.com/5TJyrlU.png
+
+## App Grid
+
+![App Grid](https://i.imgur.com/kmnVYXU.png)
 
 ## Dock & Panel
 
