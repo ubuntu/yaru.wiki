@@ -77,7 +77,7 @@ When you press the Ubuntu button or the keyboard shortcut super+A a grid of inst
 
 ### Message tray & Calendar
 
-![Message Tray](https://i.imgur.com/CHMqiLg.gif)
+![Message Tray](https://i.imgur.com/1c2d5UN.gif)
 
 ## Application, Video input & workspace switchers
 
