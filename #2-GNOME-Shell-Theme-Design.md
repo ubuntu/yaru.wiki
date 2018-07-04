@@ -8,7 +8,7 @@ Reminder to myself: use the default wallpaper in every screenshot!
 
 ![Dash2](https://i.imgur.com/cLMZnPo.png)
 
-![Dash3](https://i.imgur.com/5TJyrlU.png
+![Dash3](https://i.imgur.com/5TJyrlU.png)
 
 ### App Grid
 
