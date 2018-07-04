@@ -1,18 +1,11 @@
-Reminder to myself: use the default wallpaper in every screenshot!
+We continued to present the GNOME Shell in it's darkly, subtle and originally form made by the upstream designers who did a really great job. Yet we adapted the colors and assets to the ubuntu colors.
+We also added a good portion of transparency in all kind of places.
 
 ## Dash
 
-GNOME has some “state” / “presentation mode” called GNOME dash which includes the following things all merged together in one awesome space:
+GNOME has an awesome way of zooming out of the application you use and enter an overview mode called GNOME dash which consists of three basic sub-states:
 
-- window thumbnail spread
-workspace panel were you can drag the window thumbnails onto
-search for applications and files
-This can be opened by either clicking the “activities” button in the upper left corner OR by just pressing the super key (windows key)
-
-- There is also an alternative version of this dash called application grid which you can either open by pressing super + A or by clicking the application grid icon in the ubuntu dock (if you are using the default ubuntu theme it’s that app grid icon which you prbly know from android or the ubuntu icon if you are using the communitheme)
-In this application grid you can also type just right away to search.
-
-### Activities
+- Activities, which is an overview which shows all opened applications in the current workspace as thumbnails, but you can also type right away to enter the search result state
 
 ![Dash1](https://i.imgur.com/hC98wNU.png)
 
@@ -20,9 +13,14 @@ In this application grid you can also type just right away to search.
 
 ![Dash3](https://i.imgur.com/5TJyrlU.png)
 
-### App Grid
+
+
+- Search results
+
+- App Grid
 
 ![App Grid](https://i.imgur.com/kmnVYXU.png)
+
 
 ## Dock & Panel
 
