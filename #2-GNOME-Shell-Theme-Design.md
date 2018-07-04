@@ -3,6 +3,8 @@ We also added a good portion of transparency in all kind of places. The main bac
 
 ![Jet](https://i.imgur.com/jVay2db.png)
 
+The general design idea we tried to bring to life, is that the shell we colored and styled should symbolize an overlay which drops down one level upon your applications. It could be a metaphor to a curtain made of black silk under which the currently running applications hide.
+
 ## Dock & Panel
 
 Upstream GNOME shell has a medium transparency applied to its panel. We kept this transparency but also added the same level of transparency to the ubuntu dock (dash-to-dock-extension).
