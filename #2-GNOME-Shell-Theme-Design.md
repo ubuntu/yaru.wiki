@@ -38,11 +38,11 @@ This is an overview which shows all opened applications in the current workspace
 
 ![Dash1](https://i.imgur.com/hC98wNU.png)
 
-When one hovers to the right edge of the screen the workspace panel fades in.
+When one hovers to the right edge of the screen the workspace panel fades in which also uses the same "Jet"-color as the panel, the dock and the search entry and also the same level of transparency. When you hover above one of the window thumbnails, a medium sized border, colored in a transparent, milky grey, and an ubuntu-orange colored close button appears, with which you can (obviously) close the application.
 
 ![Dash2](https://i.imgur.com/cLMZnPo.png)
 
-You can drag one of the window thumbnails of the overview onto the workspace panel.
+You can drag one of the window thumbnails of the overview onto the workspace panel. 
 
 ![Dash3](https://i.imgur.com/5TJyrlU.png)
 
