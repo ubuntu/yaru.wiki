@@ -52,12 +52,10 @@ Reminder to myself: use the default wallpaper in every screenshot!
 
 ![Workspace switcher](https://i.imgur.com/smZEgI4.gif)
 
-## OSD
+## OSDs
 
-## Entries
-
-## Sliders
-
-## Switches
+![OSDs](https://i.imgur.com/AsxpoCO.gif)
 
 ## Message tray & Calendar
+
+![Message Tray](https://i.imgur.com/CHMqiLg.gif)
