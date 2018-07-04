@@ -6,7 +6,7 @@ We also added a good portion of transparency in all kind of places. The main bac
 ## Dock & Panel
 
 Upstream GNOME shell has a medium transparency applied to its panel. We kept this transparency but also added the same level of transparency to the ubuntu dock (dash-to-dock-extension).
-When a window is maximized or attached to a screen edge, the dock and panel lose all their transparency and enter a fully opaque color mode.
+When a window is maximized or attached to a screen edge, the dock and panel lose all their transparency and enter a fully opaque "Jet"-color mode.
 
 ### Not maximized
 
