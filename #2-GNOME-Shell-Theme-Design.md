@@ -1,27 +1,6 @@
 We continued to present the GNOME Shell in it's darkly, subtle and originally form made by the upstream designers who did a really great job. Yet we adapted the colors and assets to the ubuntu colors.
 We also added a good portion of transparency in all kind of places.
 
-## Dash
-
-GNOME has an awesome way of zooming out of the application you use and enter an overview mode called GNOME dash which consists of three basic sub-states:
-
-- Activities, which is an overview which shows all opened applications in the current workspace as thumbnails, but you can also type right away to enter the search result state
-
-![Dash1](https://i.imgur.com/hC98wNU.png)
-
-![Dash2](https://i.imgur.com/cLMZnPo.png)
-
-![Dash3](https://i.imgur.com/5TJyrlU.png)
-
-
-
-- Search results
-
-- App Grid
-
-![App Grid](https://i.imgur.com/kmnVYXU.png)
-
-
 ## Dock & Panel
 
 ### Not maximized
@@ -35,6 +14,35 @@ GNOME has an awesome way of zooming out of the application you use and enter an 
 ### Notification badges
 
 ![Notification Badges](https://i.imgur.com/ywLNdg7.png)
+
+## Dash
+
+GNOME has an awesome way of zooming out of the application you use and enter an overview mode called GNOME dash which consists of three basic sub-states. We decided to give the dash and it's components the same level of transparency as the dock and panel have it their unmaximized window state
+
+### Activities
+
+This is an overview which shows all opened applications in the current workspace as thumbnails, but you can also type right away to enter the search result state.
+
+![Dash1](https://i.imgur.com/hC98wNU.png)
+
+When one hovers to the right edge of the screen the workspace panel fades in.
+
+![Dash2](https://i.imgur.com/cLMZnPo.png)
+
+You can drag one of the window thumbnails of the overview onto the workspace panel.
+
+![Dash3](https://i.imgur.com/5TJyrlU.png)
+
+
+
+- Search results
+
+- App Grid
+
+![App Grid](https://i.imgur.com/kmnVYXU.png)
+
+
+
 
 ## Popups
 
