@@ -13,7 +13,7 @@ The Gtk-3-Theme is available in two color variants:
 ## Menus
 
 The first focus when styling the menus was to receive a proper usability. So we added the same drop shadow, also known as box-shadow in the context of gtk3-theming, as we've added to the Gtk3Popovers. With this drop-shadow the visibility of the menus stays constantly at the same level - no matter upon which background they are rendered. 
-After logical consistency adaptations, like the border-radius of the four background edges, a very hot topic arose: the menu entries. Our first beautiful attempt to have no background padding at all but using half-rounded edges for the first and the last menu-entry, failed due to technical limitations: a "bleeding" of the hover effect. and the complexity of children in the menu hierarchy. Finally we've gone with the convenience and adapted the shape and the entries of our menu to commonly known solutions from popular software available. 
+After logical consistency adaptations, like the border-radius of the four background edges, a very hot topic arose: the menu entries. Our first beautiful attempt to have no background padding at all but using half-rounded edges for the first and the last menu-entry, failed due to technical limitations: a "bleeding" of the hover effect and the complexity of children in the menu hierarchy. Finally we've gone with the convenience and adapted the shape and the entries of our menu to commonly known solutions from popular software available. 
 
 ![Menus](https://i.imgur.com/gHcRQ2w.gif)
 
@@ -21,11 +21,15 @@ After logical consistency adaptations, like the border-radius of the four backgr
 ![Sub-Menus](https://i.imgur.com/7L6Gds4.gif)
 
 ### Top Menus
+To make the topmenus more elegant we wanted to melt it together with the headerbar by using the same background color.
+Labels for menu entries (_like_ **File, Edit, View**...) are colored gray until selected. On selection the text turns white and we kept the line underneath the label from Adwaita (of course we used orange here).
+Similar to the other menus, the menu itself _(the white part)_ have a drop shadow and rounded corners at the bottom. We kept the top corners sharp to avoid that the menu would look detached from the topmenu.
+
 ![Topmenus](https://i.imgur.com/5dRtSiP.gif)
 
 ## GtkButton
 
-[Skeuomorphism](https://en.wikipedia.org/wiki/Skeuomorph) (i.e. three dimensional look) or flat: that was one of the most discussed topics when styling the buttons and there were several iterations. From gray 3D buttons to white flat buttons. Yet we found a middle ground with a re-engineering of the Unity8 buttons. They start of as just a little bit leveled above the background. When hovering above the buttons they receive a little more shadow and thus the 3D-look strengthens a bit more. 
+[Skeuomorphism](https://en.wikipedia.org/wiki/Skeuomorph) (i.e. three dimensional look) or flat: that was one of the most discussed topics when styling the buttons and there were several iterations. From gray 3D buttons to white flat buttons. Yet we found a middle ground with a re-engineering of the Unity8 buttons. They start of as just a little bit leveled above the background. When hovering above the buttons they receive a little more shadow and thus the 3D-look strengthens a bit more. The shadows and highlights help users understand which elements are interactive.
 
 ![Normal Buttons](https://i.imgur.com/rMsJeF1.png?1)
 
@@ -49,6 +53,8 @@ After logical consistency adaptations, like the border-radius of the four backgr
 ![Toggle active hover](https://i.imgur.com/hZdB3Pb.gif)
 
 ## GtkEntry
+The entry fields have very subtle top shadow and to give it a sunken look. 
+
 ![Entry](https://i.imgur.com/Ea2RKKt.png)
 
 ### Hover
@@ -58,6 +64,8 @@ After logical consistency adaptations, like the border-radius of the four backgr
 ![Entry active](https://i.imgur.com/IrvFaWh.gif)
 
 ## GtkSpinButton
+The animated spinning is colored blue to match the theme.
+
 ![Spinbutton](https://i.imgur.com/zCO6KGb.png)
 ![spinbutton horizontal](https://i.imgur.com/ng7RbXL.png)
 
@@ -95,6 +103,7 @@ After logical consistency adaptations, like the border-radius of the four backgr
 ![Spinner](https://i.imgur.com/1ZmfQdZ.gif)
 
 ## GtkSwitch
+Again very much inspired by the Unity 8 design. Here colors are used to indicate if the switch is active or deactivated. A subtle shadow and a smooth animation was added as well.
 
 ### Hover
 ![Switchhover](https://i.imgur.com/giV21uT.gif)
@@ -110,12 +119,18 @@ After logical consistency adaptations, like the border-radius of the four backgr
 ![Scaleprogress](https://i.imgur.com/ysfoIeE.gif)
 
 ## GtkNotebook
+We kept the classic tab look that also was used in the Ambiance theme, as opposed to the modern trending flat style used in Unity 8, Adwaita and Google's Material design.
+
 ![notebook](https://i.imgur.com/WPGekGv.gif)
 
 ## GtkTreeView
 ![treeview](https://i.imgur.com/L1HtLgP.gif)
 
 ## GtkTextView
+This was yet another hot topic! 
+We wanted to move away from the semi transparent orange that was used in Ambiance, because it appeared pink or salmon. We tried the new Ubuntu orange which we also use for selections, but felt that it was too much. The challenge here was that this should be used for text-selections as well as entry fields. We landed on a light version of the blue that we already used for sliders and progress-bars - similar to Unity 8. One of the advantages of using a very light color is that the text color doesn't change when selected.
+For the dark theme, we translated this to a slight darker blue with dark text.
+
 ![Textview](https://i.imgur.com/hA47cUN.gif)
 
 ## GtkIconView
@@ -123,7 +138,11 @@ After logical consistency adaptations, like the border-radius of the four backgr
 
 ## GtkToolbar
 
+
 ## GtkListBox
+This required a lot of experimentation too. We tried a lot of different ideas to reduce the use of orange. Although there were some great ideas, none of them had that Ubuntu feeling. So after the long journey it felt like coming home when we finally returned to the solid orange.
+Here we again use gray for hover and change the label to orange with white text and icon on selection.
+
 ![listbox](https://i.imgur.com/o6XGozR.gif)
 
 ## Undershoots and overshoots
@@ -135,6 +154,8 @@ These indicate whether there is content that can be scrolled to. We use a transp
 ![Notifications](https://i.imgur.com/47XYwJ6.png)
 
 ## GtkPopover
+Similar to context menus, popovers have a white background, rounded corners and a drop shadow.
+
 ![Popover](https://i.imgur.com/oupXnte.gif)
 
 ## Infobars
@@ -142,6 +163,8 @@ These indicate whether there is content that can be scrolled to. We use a transp
 ![Infobar2](https://i.imgur.com/naqH1BR.gif)
 
 ## Update notification badges
+Notification badges are colored green. This seems like a natural fit as updating is always recommended and the badge is connected to the suggested action button.
+
 ![updates](https://i.imgur.com/npilp8Q.png)
 
 # Gtk-2-Theme
