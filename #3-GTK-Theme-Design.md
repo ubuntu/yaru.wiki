@@ -64,7 +64,6 @@ The entry fields have very subtle top shadow and to give it a sunken look.
 ![Entry active](https://i.imgur.com/IrvFaWh.gif)
 
 ## GtkSpinButton
-The animated spinning is colored blue to match the theme.
 
 ![Spinbutton](https://i.imgur.com/zCO6KGb.png)
 ![spinbutton horizontal](https://i.imgur.com/ng7RbXL.png)
@@ -100,6 +99,9 @@ The animated spinning is colored blue to match the theme.
 ![chkbtnactive](https://i.imgur.com/B5ebkmR.gif)
 
 ## GtkSpinner
+
+The animated spinning is colored blue to match the theme. The assets come from the Suru icon theme. 
+
 ![Spinner](https://i.imgur.com/1ZmfQdZ.gif)
 
 ## GtkSwitch
