@@ -5,10 +5,25 @@ One of the first pretty set ideas from the discussions on the hub where to use a
 
 The GTK-3-Theme is available in two color variants:
 
-- Light
+- **Light:**
 ![widgetfactorylight](https://i.imgur.com/h1nKYKi.png)
-- Dark
+- **Dark:**
 ![widgetfactorydark](https://i.imgur.com/jbzRIVz.png)
+
+## Headerbars
+For both the light and dark theme, we use the same dark headerbar (or title bar as they are often referred to). We looked at Unity 8 for inspiration, but found the contrast against the light window content, too harsh.
+We landed on #292929, but by adding +2 red to the RGB, the color felt warmer, browner and more like Ubuntu.
+
+![hex292929](https://i.imgur.com/u1UfBYe.png)
+
+To make it easier to distinguish overlapping windows, we added a light gray border to the top of the window. This gives the illusion that there's light from above.
+The window controls also went through several iterations. Here we kept the orange circle as a link to the Ambiance theme. 
+Unfocused windows (backdrop) lose their colors slightly to be less attention grabbing.
+
+![headerbarsgif](https://i.imgur.com/ayPBBkd.gif)
+
+
+
 
 ## Menus
 
