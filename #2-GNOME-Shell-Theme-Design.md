@@ -107,9 +107,9 @@ These three overlays can be toggled by certain keyboard shortcuts. We themed all
 
 ## OSDs
 
-On screen displays pop-up for certain keyboard shortcuts, too. These OSDs are styled as the panel pop-ups and the switcher pop-ups. We tried to color these white but ended up with the dark version, because the contrast is better on most (not all) applications. All progress bars are covered in the globally defined, light blue we use for progress and activities:
+On screen displays pop-up for certain keyboard shortcuts, too. These OSDs are styled as the panel pop-ups and the switcher pop-ups. We tried to color these white but ended up with the dark version, because the contrast is better on most (not all) applications. All progress bars are covered in the globally defined, light blue we use for progress and activities. The box-shadow of the switchers pop-ups is also applied here, for the same reason:
 
-![OSDs](https://i.imgur.com/AsxpoCO.gif)
+![OSDs](https://i.imgur.com/8ibzoQg.gif)
 
 ## Dialogues
 
