@@ -91,7 +91,7 @@ This was (surprisingly) a rather hot topic! In the end we've gone with this vers
 
 ## Application, Video input & workspace switchers
 
-These three overlays can be toggled by certain keyboard shortcuts. We themed all like the shell pop-ups: Jet-colored, a super soft transparency, and with the transparent light grey border. The currently selected element is highlighted with the global light grey.
+These three overlays can be toggled by certain keyboard shortcuts. We themed all like the shell pop-ups: Jet-colored, a super soft transparency, and with the transparent light grey border. The currently selected element is highlighted with the global light grey. For a better visibility on different backgrounds we've also added a box-shadow.
 
 - App Switcher (Alt + tab)
 
@@ -103,7 +103,7 @@ These three overlays can be toggled by certain keyboard shortcuts. We themed all
 
 - Video Input switcher (super+P)
 
-![Videoinputswitcher](https://i.imgur.com/9CKTlgz.gif)
+![Videoinputswitcher](https://i.imgur.com/xaqK7f4.gif)
 
 ## OSDs
 
