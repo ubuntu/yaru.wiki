@@ -95,11 +95,11 @@ These three overlays can be toggled by certain keyboard shortcuts. We themed all
 
 - App Switcher (Alt + tab)
 
-![App Switcher](https://i.imgur.com/7iSfPJ5.gif)
+![App Switcher](https://i.imgur.com/fdBbbiL.gif)
 
 - Workspace Switcher (ctrl+alt+arrow-up/down)
 
-![Workspace switcher](https://i.imgur.com/smZEgI4.gif)
+![Workspace switcher](https://i.imgur.com/lhPpB7C.gif)
 
 - Video Input switcher (super+P)
 
