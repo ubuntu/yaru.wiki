@@ -61,7 +61,7 @@ Active or pressed effect looks like the button surface goes below the main view 
 
 ![Normal active](https://i.imgur.com/g3Xp4lV.gif)
 
-Button style is shared among with the other widget with the similar functionalities, like ToggleButtons and SpinButtons.
+Button style is shared among with the other widget with the similar functionalities, like **ToggleButtons** and **SpinButtons**.
 
 
 ## GtkToggleButton
