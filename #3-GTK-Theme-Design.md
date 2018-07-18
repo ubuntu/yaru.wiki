@@ -33,6 +33,9 @@ After logical consistency adaptations, like the border-radius of the four backgr
 ![Menus](https://i.imgur.com/gHcRQ2w.gif)
 
 ### Sub-Menus
+
+Submenu items adopt the same style as menus.
+
 ![Sub-Menus](https://i.imgur.com/7L6Gds4.gif)
 
 ### Top Menus
@@ -44,18 +47,26 @@ Similar to the other menus, the menu itself _(the white part)_ have a drop shado
 
 ## GtkButton
 
-[Skeuomorphism](https://en.wikipedia.org/wiki/Skeuomorph) (i.e. three dimensional look) or flat: that was one of the most discussed topics when styling the buttons and there were several iterations. From gray 3D buttons to white flat buttons. Yet we found a middle ground with a re-engineering of the Unity8 buttons. They start of as just a little bit leveled above the background. When hovering above the buttons they receive a little more shadow and thus the 3D-look strengthens a bit more. The shadows and highlights help users understand which elements are interactive.
+[Skeuomorphism](https://en.wikipedia.org/wiki/Skeuomorph) (i.e. three dimensional look) or flat: that was one of the most discussed topics when styling the buttons and there were several iterations. From gray 3D buttons to white flat buttons. Yet we found a middle ground with a re-engineering of the Unity8 buttons, so they are composed on surfaces on slightly different levels. They start of as just a little bit leveled above the background. The shadows and highlights help users understand which elements are interactive.
 
 ![Normal Buttons](https://i.imgur.com/rMsJeF1.png?1)
 
 ### Hover
+When hovering above the buttons they receive a little more shadow and thus the 3D-look strengthens a bit more
+
 ![Normal hover](https://i.imgur.com/aZoJX7Q.gif)
 
 ### Active
+Active or pressed effect looks like the button surface goes below the main view level, so that it is clearly different than Normal, Hover or disable state.
+
 ![Normal active](https://i.imgur.com/g3Xp4lV.gif)
+
+Button style is shared among with the other widget with the similar functionalities, like ToggleButtons and SpinButtons.
 
 
 ## GtkToggleButton
+Toggle buttons are buttons that can keep the pressed state. Their look is the same as normal buttons, except they require one more hover effect when the button is active/pressed (Active Hover).
+
 ![normal toggle](https://i.imgur.com/6C6qSVu.png)
 
 ### Hover
@@ -66,17 +77,6 @@ Similar to the other menus, the menu itself _(the white part)_ have a drop shado
 
 ### Active hover
 ![Toggle active hover](https://i.imgur.com/hZdB3Pb.gif)
-
-## GtkEntry
-The entry fields have very subtle top shadow and to give it a sunken look. 
-
-![Entry](https://i.imgur.com/Ea2RKKt.png)
-
-### Hover
-![Entry hover](https://i.imgur.com/Y5aFbE8.gif)
-
-### Active
-![Entry active](https://i.imgur.com/IrvFaWh.gif)
 
 ## GtkSpinButton
 
@@ -89,20 +89,28 @@ The entry fields have very subtle top shadow and to give it a sunken look.
 ### Active
 ![Spinbtn active](https://i.imgur.com/MqCA2nY.gif)
 
+## GtkEntry
+The entry fields have very subtle top shadow and to give it a sunken look, similar to active toggle buttons.
+
+![Entry](https://i.imgur.com/Ea2RKKt.png)
+
+### Hover
+Since entries do not have an active effect, like button, we decided to not provide an hover effect.
+
+![Entry hover](https://i.imgur.com/Y5aFbE8.gif)
+
+### Selected
+Entries are active when the user can write on them once selected. As well as other widgets, the selection state is shown by the orange "selection ring".
+
+![Entry active](https://i.imgur.com/IrvFaWh.gif)
+
 ## GtkRadioButton
+Radio and Check buttons shows active selections (mutually exclusive or not). Adopting Unity8 style, we kept the green color for checked elements and same hover effect of both checked and unchecked.
+
 ![radiobtn](https://i.imgur.com/3MqlPjn.png)
 
 ### Hover
 ![Radio hover](https://i.imgur.com/36nvt5r.gif)
-
-## GtkRadioButton with Image
-![Radioimg](https://i.imgur.com/2mp8I1A.png)
-
-### Hover
-![radioimghover](https://i.imgur.com/KBi5LiL.gif)
-
-### Active
-![radioimgactive](https://i.imgur.com/5I3qPrc.gif)
 
 ## GtkCheckButton
 ![Checkbtn](https://i.imgur.com/ADv5dZH.png)
@@ -113,14 +121,24 @@ The entry fields have very subtle top shadow and to give it a sunken look.
 ### Active
 ![chkbtnactive](https://i.imgur.com/B5ebkmR.gif)
 
+## GtkRadioButton with Image
+Radio Buttons with image are an exception. They look like buttons, so we used the same button style.
+![Radioimg](https://i.imgur.com/2mp8I1A.png)
+
+### Hover
+![radioimghover](https://i.imgur.com/KBi5LiL.gif)
+
+### Active
+![radioimgactive](https://i.imgur.com/5I3qPrc.gif)
+
 ## GtkSpinner
 
-The animated spinning is colored blue to match the theme. The assets come from the Suru icon theme. 
+The animated spinning is colored blue to match the theme. The assets come from the Suru icon theme, which is an evolution of Unity8 spinner. 
 
 ![Spinner](https://i.imgur.com/1ZmfQdZ.gif)
 
 ## GtkSwitch
-Again very much inspired by the Unity 8 design. Here colors are used to indicate if the switch is active or deactivated. A subtle shadow and a smooth animation was added as well.
+Again very much inspired by the Unity 8 design, but with the same level effect that button have: the area on which the knob slides is slightly below the main view. Colors are used to indicate active or de-active switch state.
 
 ### Hover
 ![Switchhover](https://i.imgur.com/giV21uT.gif)
@@ -129,6 +147,7 @@ Again very much inspired by the Unity 8 design. Here colors are used to indicate
 ![switchactive](https://i.imgur.com/ANyydz6.gif)
 
 ## GtkScale
+Scales, as some other widgets, come from Unity8.
 ![Scale](https://i.imgur.com/oWoc2Zl.png)
 
 ### Active
