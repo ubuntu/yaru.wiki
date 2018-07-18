@@ -11,7 +11,7 @@ The GTK-3-Theme is available in two color variants:
 ![widgetfactorydark](https://i.imgur.com/Lw3uxIt.png)
 
 ## Headerbars
-For both the light and dark theme, we use the same dark headerbar (or title bar for application that have not yet switched to the new GTK style). We looked at Unity 8 for inspiration, but found the contrast against the light window content, too harsh and cold.
+For both the light and dark theme, we use the same dark headerbar (or title bar for applications that have not yet switched to the new GTK style). We looked at Unity 8 for inspiration, but found the contrast against the light window content, too harsh and cold.
 We landed on #292929, but by adding +2 red to the RGB, the color felt warmer, browner and more like Ubuntu.
 
 ![hex292929](https://i.imgur.com/u1UfBYe.png)
