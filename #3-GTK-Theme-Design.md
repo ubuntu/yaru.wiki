@@ -6,9 +6,9 @@ One of the first pretty set ideas from the discussions on the hub where to use a
 The GTK-3-Theme is available in two color variants:
 
 - **Light:**
-![widgetfactorylight](https://i.imgur.com/h1nKYKi.png)
+![widgetfactorylight](https://i.imgur.com/ZG7GIYM.png)
 - **Dark:**
-![widgetfactorydark](https://i.imgur.com/jbzRIVz.png)
+![widgetfactorydark](https://i.imgur.com/Lw3uxIt.png)
 
 ## Headerbars
 For both the light and dark theme, we use the same dark headerbar (or title bar as they are often referred to). We looked at Unity 8 for inspiration, but found the contrast against the light window content, too harsh.
