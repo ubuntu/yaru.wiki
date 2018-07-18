@@ -105,7 +105,7 @@ Entries are active when the user can write on them once selected. As well as oth
 ![Entry active](https://i.imgur.com/IrvFaWh.gif)
 
 ## GtkRadioButton
-Radio and Check buttons shows active selections (mutually exclusive or not). Adopting Unity8 style, we kept the green color for checked elements and same hover effect of both checked and unchecked.
+Adopting Unity8 style, we kept the green color for checked elements and same hover effect of both checked and unchecked.
 
 ![radiobtn](https://i.imgur.com/3MqlPjn.png)
 
