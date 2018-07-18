@@ -123,6 +123,7 @@ Adopting Unity8 style, we kept the green color for checked elements and same hov
 
 ## GtkRadioButton with Image
 Radio Buttons with image are an exception. They look like buttons, so we used the same button style.
+
 ![Radioimg](https://i.imgur.com/2mp8I1A.png)
 
 ### Hover
