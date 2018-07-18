@@ -26,11 +26,11 @@ When a window is maximized or attached to a screen edge, the dock and panel lose
 
 - Not maximized
 
-![Dock & Panel](https://i.imgur.com/Gh6YHbX.png)
+![Dock & Panel](https://i.imgur.com/qF6aktj.png)
 
 - Maximized Window
 
-![Maxed](https://i.imgur.com/NBNrs5X.png)
+![Maxed](https://i.imgur.com/EXelRse.png)
 
 ### Notification badges, active application and running windows indication
 
