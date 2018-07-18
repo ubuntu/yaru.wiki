@@ -53,7 +53,7 @@ This is an overview which shows all opened applications in the current workspace
 
 When one hovers to the right edge of the screen the workspace panel fades in which also uses the same "Jet"-color as the panel, the dock and the search entry and also the same level of transparency:
 
-![Dash2](https://i.imgur.com/cLMZnPo.png)
+![Dash2](https://i.imgur.com/GDPpsyx.png)
 
 You can position one of the window thumbnails of the overview onto the workspace panel "via drag an drop". We didn't change anything here, since this is a functionality and out of our mission:
 
