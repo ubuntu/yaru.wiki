@@ -69,7 +69,7 @@ In any possible state of the dash you can just type to start a search. The searc
 
 When you press the Ubuntu button or the keyboard shortcut super**+**A a grid of installed-application-icons appears. This has two stacks: "Frequent" and "All" which can be switched to with clicking the buttons in the bottom. What we've changed here, is the running application indicator. We changed this from a 3px underline to an even round Ubuntu-orange dot which is on par with the open window indicator in the dock:
 
-![App Grid](https://i.imgur.com/kmnVYXU.png)
+![App Grid](https://i.imgur.com/LkrVIY1.png)
 
 ## Popups
 
