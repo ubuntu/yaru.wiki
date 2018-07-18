@@ -18,7 +18,7 @@ We landed on #292929, but by adding +2 red to the RGB, the color felt warmer, br
 
 To make it easier to distinguish overlapping windows, we added a light gray border to the top of the window. This gives the illusion that there's light from above.
 The window controls also went through several iterations. Here we kept the orange circle as a link to the Ambiance theme. 
-Unfocused windows (backdrop) lose their colors slightly to be less attention grabbing.
+Unfocused windows (backdrop window state) slightly lose their colors to be less attention grabbing.
 
 ![headerbarsgif](https://i.imgur.com/ayPBBkd.gif)
 
@@ -27,8 +27,8 @@ Unfocused windows (backdrop) lose their colors slightly to be less attention gra
 
 ## Menus
 
-The first focus when styling the menus was to receive a proper usability. So we added the same drop shadow, also known as box-shadow in the context of gtk3-theming, as we've added to the Gtk3Popovers. With this drop-shadow the visibility of the menus stays constantly at the same level - no matter upon which background they are rendered. 
-After logical consistency adaptations, like the border-radius of the four background edges, a very hot topic arose: the menu entries. Our first beautiful attempt to have no background padding at all but using half-rounded edges for the first and the last menu-entry, failed due to technical limitations: a "bleeding" of the hover effect and the complexity of children in the menu hierarchy. Finally we've gone with the convenience and adapted the shape and the entries of our menu to commonly known solutions from popular software available. 
+The first focus when styling the menus was to improve their visibility, so we added the same drop shadow (using a box-shadow CSS property) that we have adopted for Gtk3Popovers. With this drop-shadow, the visibility of the menus stays constantly at the same level - no matter upon which background they are rendered. 
+After logical consistency adaptations, like the border-radius of the four background edges, a very hot topic arose: the menu entries. The first version, based on half-rounded edges for the first and the last menu-entry, failed due to technical limitations: a "bleeding" of the hover effect and the complexity of children in the menu hierarchy. We solved this issue adopting a top and bottom padding, so that no menu entry has rounded edges. 
 
 ![Menus](https://i.imgur.com/gHcRQ2w.gif)
 
