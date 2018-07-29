@@ -155,6 +155,7 @@ As opposed to Unity 8, we had to use circles for the knob, because Gnome Shell d
 
 ### Active
 We decided that the selection ring _(or focus ring)_ should span the whole widget, rather than just the knob. 
+
 ![Scaleactive](https://i.imgur.com/Ztp9ZiT.gif)
 ![Scaleprogress](https://i.imgur.com/ysfoIeE.gif)
 
