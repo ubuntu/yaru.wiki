@@ -148,10 +148,13 @@ Again very much inspired by the Unity 8 design, but with the same level effect t
 ![switchactive](https://i.imgur.com/ANyydz6.gif)
 
 ## GtkScale
-Scales, as some other widgets, come from Unity8.
+The scales were also inspired by Unity 8. A thin line, colored blue and gray with a white knob.
+As opposed to Unity 8, we had to use circles for the knob, because Gnome Shell does not support squricles. Although this limitation only applies to the shell, we wanted the same style in both GTK and the shell.
+
 ![Scale](https://i.imgur.com/oWoc2Zl.png)
 
 ### Active
+We decided that the selection ring _(or focus ring)_ should span the whole widget, rather than just the knob. 
 ![Scaleactive](https://i.imgur.com/Ztp9ZiT.gif)
 ![Scaleprogress](https://i.imgur.com/ysfoIeE.gif)
 
