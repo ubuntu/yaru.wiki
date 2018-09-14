@@ -20,12 +20,15 @@ Although the underlying gtk changed a lot, ambiance and the icon theme adapted t
 With
 
 [the base dark color](http://www.color-hex.com/color/3c3b37) as a window title bar background color:
+
 ![Base](https://i.imgur.com/1wZOBu9.png)
 
 [a base light color](http://www.color-hex.com/color/f2f1f0) for window backgrounds:
+
 ![Ambiancelight](https://i.imgur.com/uqMfwZI.png)
 
 and the classic ubuntu [orange](http://www.color-hex.com/color/f07746) we know from ambiance as an accent color:
+
 ![Ambianceorange](https://i.imgur.com/EuDHLqN.png)
 
 ## The wish for something new
@@ -34,20 +37,31 @@ and the classic ubuntu [orange](http://www.color-hex.com/color/f07746) we know f
 
 Though the ambiance gtk theme brought the "Ubuntu feel" to the GNOME shell and the design ideas still work, in terms of usability, most of it's design metaphors started to look a bit antiquated.
 - The header bar uses a gradient
+
 ![Headerbar](https://i.imgur.com/GUyEcmX.png)
+
 - the buttons use a gradient and a very deep press effect
+
 ![ambiancebuttons](https://i.imgur.com/ndQb4yS.png)
+
 - the colors look rather soft or "washed out"
 - there are not many colors and orange is used for many things including selection of elements, text, radio buttons and checkboxes
 
 Most popular user interfaces followed the general trend to utilize a rather flat surface and soft effects for buttons or other control elements, including [Unity8](https://www.youtube.com/watch?time_continue=120&v=QZ05o0RPwUQ):
 
 - The Google Drive UI which uses the new "material design 2":
+
 ![Googledrive](https://i.imgur.com/Gvdkq5W.gif)
-- The Twitter UI which uses a very flat design, which is clearly desired by material design, too
+
+- The Twitter UI which uses a very flat design, which is clearly inspired by material design:
+
 ![Twitter](https://i.imgur.com/lN0AptO.gif)
 
-So a general wish in the community arose to bring a fresh, modern and sharp look to Ubuntu, probably because the community followed the long developed but sadly discontinued creation of Unity8 and it's very popular design ideas.
+# The call
+
+During the Artful development cycle (17.10) Didier Roche was [blogging about the Fit and Finish sprint](https://didrocks.fr/2017/08/25/ubuntu-gnome-shell-in-artful-day-8/) where people who were experienced with CCS/themeing were invited to help out with the transistion [back to Gnome](https://blog.ubuntu.com/2017/04/05/growing-ubuntu-for-cloud-and-iot-rather-than-phone-and-convergence). The goal was to fix inconsistencies, performance, behavioural or visual issues, but a general wish in the community arose to bring a fresh, modern and sharp look to Ubuntu. This was probably because the community followed the long developed but sadly discontinued creation of Unity8 and it's very popular design ideas.
+
+![comment](https://i.imgur.com/0aEPMoD.jpg)
 
 Thus a [call](https://community.ubuntu.com/t/call-for-participation-an-ubuntu-default-theme-lead-by-the-community) was made - to participate in the creation of the new default GTK3&GNOME Shell Theme for Ubuntu.
 
