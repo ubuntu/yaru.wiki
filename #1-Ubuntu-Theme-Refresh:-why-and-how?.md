@@ -1,3 +1,5 @@
+### These Wiki-pages are outdated - hopefully we'll find time to update the screenshots post 19.4
+
 # Why?
 
 ## Back to GNOME
