@@ -1,3 +1,9 @@
+# Disclaimer: this refers to the first iteration of Yaru - The second iteration of Yaru is based on Adwaita and upstream contributions. Reasoning and details can be found here: [One Theme](https://drive.google.com/open?id=1NqUnB0D23vwv5TjKWgS1VU_vUkIoDGfbSzNh_8tlVOI)
+
+______________
+
+# Yaru 1.0
+
 We continued to present the GNOME Shell in it's darkly, subtle and originally form made by the upstream designers who did a really great job. Yet we adapted the colors and assets to the ubuntu colors and design ideads from unity8 and unity7 and of course included some of the design ideas of [Mads Rosendahl](https://github.com/madsrh) and [Stephan Krenn](https://github.com/luxamman).
 Thus we also added a good portion of transparency in all kind of places. The main background color we use for the shell is one of the main ubuntu colors called Jet:
 
