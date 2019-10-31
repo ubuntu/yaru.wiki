@@ -1,3 +1,7 @@
+# Disclaimer: this refers to the first iteration of Yaru - The second iteration of Yaru is based on the upstream gtk theme Adwaita and our contributions to bring both themes, Yaru 1.0 and adwaita, closer together. Reasoning and details can be found here: [One Theme](https://drive.google.com/open?id=1NqUnB0D23vwv5TjKWgS1VU_vUkIoDGfbSzNh_8tlVOI)
+
+____________
+
 # GTK-3-Theme
 
 The "Communitheme" is based on Adwaita-Theme code. We set ourselves the priority to keep our code as close to Adwaita's code as possible.
