@@ -1,4 +1,4 @@
-## Disclaimer: this refers to the first iteration of Yaru - The second iteration of Yaru is based on Adwaita and upstream contributions. Reasoning and details can be found here: [One Theme](https://drive.google.com/open?id=1NqUnB0D23vwv5TjKWgS1VU_vUkIoDGfbSzNh_8tlVOI)
+## Disclaimer: this refers to the first iteration of Yaru - The second iteration of Yaru is based on the upstream shell theme and our contrutions to bring both - the upstream shell theme and the yaru 1.0 shell theme - closer together. Reasoning and details can be found here: [One Theme](https://drive.google.com/open?id=1NqUnB0D23vwv5TjKWgS1VU_vUkIoDGfbSzNh_8tlVOI)
 
 ______________
 
