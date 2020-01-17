@@ -20,7 +20,15 @@ The current upstream Gtk Theme consists of the following SCSS source files, whic
 1. Latest changes in the upstream themes are tracked via GitHub Actions which create pull requests when upstream has new changes, to merge them into the dedicated upstream directories for [gtk](https://github.com/ubuntu/yaru/tree/master/gtk/upstream/gtk%2B3.0/Adwaita) and [gnome-shell](https://github.com/ubuntu/yaru/tree/master/gnome-shell/upstream).
 2. Because we have small differences from upstream we can not just copy paste the changes into the [gtk](https://github.com/ubuntu/yaru/tree/master/gtk/src/default/gtk-3.20) and [gnome-shell](https://github.com/ubuntu/yaru/tree/master/gnome-shell/src) directories. Thus we need to create separate branches based on the branches GitHub action uses: upstream-gtk-update for an update to **our** Gtk theme and upstream-gnome-shell-update for an update to **our** gnome shell theme.
 3. For an update to the gtk theme we then copy the _common.scss file from the [gtk upstream directory](https://github.com/ubuntu/yaru/tree/master/gtk/upstream/gtk%2B3.0/Adwaita) into our [gtk src directory](https://github.com/ubuntu/yaru/tree/master/gtk/src/default/gtk-3.20).
-4. Now we need to revert the changes to [all border-radius variables](https://github.com/ubuntu/yaru/blob/master/gtk/src/default/gtk-3.20/_common.scss#L9) and to [the size variant variable](https://github.com/ubuntu/yaru/blob/master/gtk/src/default/gtk-3.20/_common.scss#L15) - set the value to anything but not "default", so the theme gets slimmed down again.
+4. Now we need to revert the changes to [all border-radius variables](https://github.com/ubuntu/yaru/blob/master/gtk/src/default/gtk-3.20/_common.scss#L9) - they should keep the following values:
+
+```css
+$button_radius: 4px;
+$menu_radius: 4px;
+$window_radius: $button_radius + 3;
+$popover_radius: $button_radius + 2;
+```
+and to [the size variant variable](https://github.com/ubuntu/yaru/blob/master/gtk/src/default/gtk-3.20/_common.scss#L15) - set the value to anything but **not** "default", so the theme gets slimmed down again.
 
 
 
