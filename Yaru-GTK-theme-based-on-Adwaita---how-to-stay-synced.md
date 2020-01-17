@@ -13,41 +13,45 @@ The current upstream Gtk Theme consists of the following SCSS source files, whic
 There are certain details which we change in Yaru because we found a styling mistake in the upstream code which needs time to be backported or because we simply disagree on a styling from upstream.
 
 Current differences:
-- we use the "compact" mode usable in the upstream _common.scss file 
+- we use the "compact" mode usable in the upstream _common.scss file which shrinks buttons, entries and the headerbar a little bit
+- we removed the gradients, text shadow and the top highlights from _drawing.scss for buttons, check/radios and the headerbar
+- we use another SCSS file (_headbar.scss) for a special color variant of the theme which uses light backgrounds and dark text except for the headerbar where a dark background and light text is used - currently it is not possible to make this happen with the upstream theme
+
+All of the changes are made with the least possible "diff" from upstream and responsibility in mind:
 
 - Do not overwrite Gtk App developers styling classes - i.e. if the app developer wants to use the .flat style class, do not make it look like a regular button and vice versa
 - Do not change the hierarchy of elements as this might cause ugly bugs
+- Basically: do not change anything except the basic colors
 
+Here are three basic rules to achieve this:
 
-
-1) Do not touch _common.scss after sync except the rounding and padding metrics in at the top (we are slimmer and less round)
-2) Try to avoid changes to _drawing.scss - if not really necessary just do not change it at all, because it can affect dozens of places in _common.scss 
-3) Play with the following colors only in _color.scss as the rest descents from those accordingly:
+1) Do **not** touch _common.scss after we merged upstream changes into our code except the [rounding](https://github.com/ubuntu/yaru/blob/master/gtk/src/default/gtk-3.20/_common.scss#L9) and [sizing](https://github.com/ubuntu/yaru/blob/master/gtk/src/default/gtk-3.20/_common.scss#L14) metrics  at the top (we are slimmer and less round)
+2) Try to avoid changes to _drawing.scss - if not really necessary just do not change it at all, because it can affect dozens of places in _common.scss, currently we are different from upstream in about 15 lines 
+3) Play with the following colors in _color.scss as the rest of the colors descents from those accordingly:
 ```
-$base_color: if($variant == 'light', #ffffff, lighten(desaturate($jet, 20%), 11%));
-$text_color: if($variant == 'light', black, white);
-$bg_color: if($variant == 'light', $porcelain, lighten($inkstone, 0.5%));
-$fg_color: if($variant == 'light', $inkstone, $porcelain);
+$base_color
+$text_color
+$bg_color
+$fg_color
 
-$selected_fg_color: #ffffff;
-$selected_bg_color: if($variant == 'light', $orange, darken($orange, 4%));
+$selected_fg_color
+$selected_bg_color
 ```
-For widgets like suggested action buttons, switches, sliders and the headerbar we have direct widgets colors:
+For widgets like suggested action buttons, switches, sliders and the headerbar we can also control the colors:
 ``` 
 //special cased widget colors
-$suggested_bg_color: if($variant == 'light', lighten($green, 5%), darken($green, 5%));
-$suggested_border_color: if($variant=='light', darken($suggested_bg_color, 5%), darken($suggested_bg_color, 10%));
-$progress_bg_color: if($variant=='light', $aubergine, darken($aubergine, 8%));
-$progress_border_color: if($variant=='light', $aubergine, darken($aubergine, 8%));
-$checkradio_bg_color: if($variant=='light', $aubergine, darken($aubergine, 8%));
-$checkradio_fg_color: #ffffff;
-$switch_bg_color: if($variant=='light', $aubergine, darken($aubergine, 8%));
-$switch_border_color: if($variant=='light', darken($aubergine, 15%), darken($borders_color, 5%));
-$focus_border_color: lighten($aubergine, 14%);
+$suggested_bg_color
+$suggested_border_color
+$progress_bg_color
+$progress_border_color
+$checkradio_bg_color
+$checkradio_fg_color
+$switch_bg_color
+$switch_border_color
+$focus_border_color
 // Headerbar bg colors for the "mixed" theme
-$headerbar_bg_color: #323030;
-$headerbar_fg_color: $porcelain;
-...
+$headerbar_bg_color
+$headerbar_fg_color
 ``` 
 
-The upstream theme is so "smart" that it changes the whole theme according to the 4 colors at the top. This is a big benefit of using the upstream theme as our start and this should be really taken as a big advantage over having our own build (not talking about meson here)
+The upstream theme is so "smart" that it changes the whole theme according to the 4 colors at the top. This is a big benefit of using the upstream theme.
