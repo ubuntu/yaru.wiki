@@ -1,14 +1,23 @@
-WIP:
+# How to brand the GNOME desktop with Ubuntu colors without causing problems for the GNOME developers
 
-The Yaru GTK themes are based on the [upstream Adwaita Gtk theme](https://gitlab.gnome.org/GNOME/gtk/tree/gtk-3-24/gtk/theme)
+The Yaru GTK themes are based on the [upstream Adwaita Gtk theme](https://gitlab.gnome.org/GNOME/gtk/tree/gtk-3-24/gtk/theme) and the Yaru GNOME Shell is theme based on the [upstream GNOME shell theme](https://gitlab.gnome.org/GNOME/gnome-shell/tree/master/data/theme).
+Those two upstream themes are not static and change over time because they belong to the gnome toolkit and the gnome shell, which's code also developes over time - so it is really important for a distribution that runs the GNOME desktop to keep the themes and the toolkit totally synced.
 
-We automatically pull the latest changes via GitHub Actions which create a Pull Request with the latest changes.
+## The upstream Gtk theme
 
 The current upstream Gtk Theme consists of the following SCSS source files, which are then linked together and converted to regular gtk.css light theme and a gtk-dark.css dark theme:
 
-- _colors.scss contains all global color variables, for example the background colors, the foreground colors, the accent colors
-- _drawing.scss contains all SCSS functions and mixins which are used for widgets that need to be styled very often in different hierarchies but always looking the same
-- _common.scss is the biggest file and it contains global metric variables but most importantly the styling for all widgets in gtk including deep hierarchies and special cases, most of the time it uses the mixins and functions from _drawing.scss
+- [_colors.scss](https://gitlab.gnome.org/GNOME/gtk/blob/gtk-3-24/gtk/theme/Adwaita/_colors.scss) contains all global color variables, for example the background colors, the foreground colors, the accent colors
+- [_drawing.scss](https://gitlab.gnome.org/GNOME/gtk/blob/gtk-3-24/gtk/theme/Adwaita/_common.scss) contains all SCSS functions and mixins which are used for widgets that need to be styled very often in different hierarchies but always looking the same
+- [_common.scss](https://gitlab.gnome.org/GNOME/gtk/blob/gtk-3-24/gtk/theme/Adwaita/_common.scss) is the biggest file and it contains global metric variables but most importantly the styling for all widgets in gtk including deep hierarchies and special cases, most of the time it uses the mixins and functions from _drawing.scss
+
+## The upstream GNOME Shell theme
+
+...
+
+## Auto-updates of upstream changes - How to process them without removing our colors and differences
+
+We automatically pull the latest changes via GitHub Actions which create a Pull Request which wants to merge them into the dedicated upstream directories for [gtk](https://github.com/ubuntu/yaru/tree/master/gtk/upstream/gtk%2B3.0/Adwaita) and [gnome-shell](https://github.com/ubuntu/yaru/tree/master/gnome-shell/upstream).
 
 There are certain details which we change in Yaru because we found a styling mistake in the upstream code which needs time to be backported or because we simply disagree on a styling from upstream.
 
