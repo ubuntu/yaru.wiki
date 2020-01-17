@@ -29,10 +29,11 @@ $window_radius: $button_radius + 3;
 $popover_radius: $button_radius + 2;
 ```
 and to [the size variant variable](https://github.com/ubuntu/yaru/blob/master/gtk/src/default/gtk-3.20/_common.scss#L15) - set the value to anything but **not** "default", so the theme gets slimmed down again.
+5. Do NOT change our _colors.scss file at all
+6. Do NOT change our _drawing.scss file at all
+7. For an update to our gnome shell theme .... ((( WIP )))
 
-
-
-### Guidelines
+### Guidelines for the Gtk Theme
 
 There are certain details which we change in Yaru because we either found a styling mistake in the upstream code or because we simply disagree on a styling from upstream.
 
