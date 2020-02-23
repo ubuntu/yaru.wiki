@@ -29,8 +29,17 @@ $window_radius: $button_radius + 3;
 $popover_radius: $button_radius + 2;
 ```
 and to [the size variant variable](https://github.com/ubuntu/yaru/blob/master/gtk/src/default/gtk-3.20/_common.scss#L15) - set the value to anything but **not** "default", so the theme gets slimmed down again.
+
+and to the [$_circ_button_padding](https://github.com/ubuntu/yaru/blob/master/gtk/src/default/gtk-3.20/_common.scss#L22):
+
+```css
+$_circ_btn_pad: if($_sizevariant=='default', 4px, 2px 6px);
+```
+
 5. Do NOT change our _colors.scss file at all
+
 6. Do NOT change our _drawing.scss file at all
+
 7. For an update to our gnome shell theme .... ((( WIP )))
 
 ### Guidelines for the Gtk Theme
