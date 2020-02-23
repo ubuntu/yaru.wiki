@@ -1,5 +1,3 @@
-### These Wiki-pages are outdated - hopefully we'll find time to update the screenshots post 19.4
-
 # Why?
 
 ## Back to GNOME
@@ -49,15 +47,7 @@ Though the ambiance gtk theme brought the "Ubuntu feel" to the GNOME shell and t
 - the colors look rather soft or "washed out"
 - there are not many colors and orange is used for many things including selection of elements, text, radio buttons and checkboxes
 
-Most popular user interfaces followed the general trend to utilize a rather flat surface and soft effects for buttons or other control elements, including [Unity8](https://www.youtube.com/watch?time_continue=120&v=QZ05o0RPwUQ):
-
-- The Google Drive UI which uses the new "material design 2":
-
-![Googledrive](https://i.imgur.com/Gvdkq5W.gif)
-
-- The Twitter UI which uses a very flat design, which is clearly inspired by material design:
-
-![Twitter](https://i.imgur.com/lN0AptO.gif)
+Most popular user interfaces followed the general trend to utilize a rather flat surface and soft effects for buttons or other control elements, including [Unity8](https://www.youtube.com/watch?time_continue=120&v=QZ05o0RPwUQ).
 
 # The call
 
@@ -70,18 +60,15 @@ Thus a [call](https://community.ubuntu.com/t/call-for-participation-an-ubuntu-de
 # How?
 
 Starting in [design discussions](https://community.ubuntu.com/t/mockups-new-design-discussions/1898) and [design mock-up threads](https://community.ubuntu.com/t/design-mockups-updates-designer-only/2053/) on the community hub, one of the more or less set portions of extracted design were
-- use the [Suru Icon Theme](https://snwh.org/suru)
+- use and improve the [Suru Icon Theme](https://dribbble.com/shots/2445623-Suru-App-Icons) with the [Freedesktop compatible Suru Icon Theme](https://snwh.org/suru) as a starting point:
+![image](https://user-images.githubusercontent.com/15329494/72533896-d7b86c80-386d-11ea-9515-9e48195b1212.png)
+![image](https://user-images.githubusercontent.com/15329494/72534418-ac824d00-386e-11ea-90d1-1ae4f1ef94dd.png) 
+
 - orientate at Unity8 were it makes sense and fits into GNOME
-- the [color palette](http://colorpeek.com/#f7f7f7,cdcdcd,888888,666666,5d5d5d,3b3b3b,111111,e95420,762572,ed3146,3eb34f,19b6ee) from 
- unity8 and/or ubuntu touch:
+- Use the [color palette](http://colorpeek.com/#FFF,F7F7F7,E5E5E5,5d5d5d,CDCDCD,666,111,000,333,C7162B,F99B11,0E8420,335280,007AA6) from the [vanilla framework made by canonical](https://docs.vanillaframework.io/settings/color-settings) and the [colors](http://colorpeek.com/#E95420,77216F,5E2750,2C001E,AEA79F) from [the Ubuntu brand](https://design.ubuntu.com/brand/colour-palette/) as a starting point
 
-![Colors](https://user-images.githubusercontent.com/15329494/39931491-db78c370-553d-11e8-81a1-c5a85d29e32b.jpg)
+## Why not just take the pure gnome upstream themes?
 
-![colors](https://i.imgur.com/g9kx6zj.png)
+While upstream is clearly doing a marvelous job with design, not everything fits exactly to the visual design language of Ubuntu and Canonical.
+After several iterations of modifying the upstream themes quiet heavily, we've ended with a less invasive approach which is described on [this](https://github.com/ubuntu/yaru/wiki/Yaru-theme-suite-workflow-and-guidelines) wiki page.
 
-- the [design concept](http://ubuntu.luxam.at/) by **@luxamman** ([here](http://stefaneduardkrenn.com/finding-ubuntu/) the original study in German) which was mostly the blueprint for the GNOME shell theme
-
-The outcome of the design discussions and mock-up postings on he community hub can be looked at on the following pages:
-
-- [GNOME Shell Theme](https://github.com/ubuntu/gtk-communitheme/wiki/%232-GNOME-Shell-Theme-Design)
-- [Gtk Theme](https://github.com/ubuntu/gtk-communitheme/wiki/%233-Gtk-Theme-Design)
