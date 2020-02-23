@@ -38,8 +38,6 @@ The smaller sizes have these features (note pixel grid):
 
 Having the backplate under the outline, but slighter smaller, does nice things when the icon renders at 100% size on the desktop :)
 
-EDIT:
-
 Small icon baseplate begins and ends halfway through a pixel:
 
 ![image](https://user-images.githubusercontent.com/38893390/75066456-c6a0f200-54e2-11ea-87f5-55cba8ebb033.png)
