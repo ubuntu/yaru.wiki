@@ -1,6 +1,6 @@
 **Couple of tips for "maximum Yaru" ( = consistency):**
 
-- See if there's an existing icon with a backplate that has the right proportions (keyboard is probably closest)
+- See if there's an existing icon with a backplate that has the right proportions (in the example of a game-controller the keyboard icon is probably closest)
 - If there isn't any that's quite right, start with [the horizontal oblong template](https://github.com/ubuntu/yaru/pull/1920/commits/94c93920db47aec3d475b06cd154e982a17ff7e8#diff-89660b729cdd4da6b13349e61341b99f) from the draft PR with the new templates
 - Save a copy of it
 - Make the baseplate layer visible, padlock it so you don't accidentally edit it, and press # for grid:
