@@ -2,7 +2,7 @@
 
 Here you can currently find:
 
-* [And introduction on why and how this theme suite started](https://github.com/ubuntu/yaru/wiki/Ubuntu-Theme-Refresh:-why-and-how%3F)
+* [And introduction on why and how this theme suite started](https://github.com/ubuntu/yaru/wiki/Ubuntu-Theme-Refresh:-why-and-how)
 
 * [A short guide how and why we edit the upstream themes to fit into our design ideas for Ubuntu](https://github.com/ubuntu/yaru/wiki/Yaru-theme-suite-workflow-and-guidelines)
 
