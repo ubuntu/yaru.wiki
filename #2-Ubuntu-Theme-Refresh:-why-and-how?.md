@@ -70,5 +70,5 @@ Starting in [design discussions](https://community.ubuntu.com/t/mockups-new-desi
 ## Why not just take the pure gnome upstream themes?
 
 While upstream is clearly doing a marvelous job with design, not everything fits exactly to the visual design language of Ubuntu and Canonical.
-After several iterations of modifying the upstream themes quiet heavily, we've ended with a less invasive approach which is described on [this](https://github.com/ubuntu/yaru/wiki/Yaru-theme-suite-workflow-and-guidelines) wiki page.
+After several iterations of modifying the upstream themes quiet heavily, we've ended with a less invasive approach which is described on [this](https://github.com/ubuntu/yaru/wiki/%233-Yaru-theme-suite-workflow-and-guidelines) wiki page.
 
