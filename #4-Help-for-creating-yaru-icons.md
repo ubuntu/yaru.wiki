@@ -1,3 +1,51 @@
+## Basic principles
+
+### Style
+
+The Yaru icons are based on [the Suru icon set](https://github.com/snwh/suru-icon-theme).  The main difference is that we use a mix of shapes for app icons, rather than a uniform squircle.
+
+Here are two Suru icons:
+
+![Suru camera icon](https://raw.githubusercontent.com/snwh/suru-icon-theme/2d8102084eaf194f04076ec6949feacb0eb4a1ba/src/fullcolor/apps/camera-app.svg)
+
+![Suru help icon](https://raw.githubusercontent.com/snwh/suru-icon-theme/2d8102084eaf194f04076ec6949feacb0eb4a1ba/src/fullcolor/apps/help-app.svg)
+
+...and here are the corresponding Yaru icons:
+
+![Yaru camera icon](https://raw.githubusercontent.com/ubuntu/yaru/257537c17db6e1539f4218371671f12ba00ddad9/icons/src/fullcolor/apps/camera-app.svg)
+
+![Yaru help icon](https://raw.githubusercontent.com/ubuntu/yaru/257537c17db6e1539f4218371671f12ba00ddad9/icons/src/fullcolor/apps/help-app.svg)
+
+As you can see, apart from the overall shape of the icon, the style is the same.  So, you should follow the [Suru style guide](https://snwh.org/suru/guidelines).  This includes instructions for drop shadows and highlights.
+
+(You'll probably find plenty of Yaru icons that deviate slightly from the Suru guidelines.  This is because we were learning as we went along and made a lot of icons in a short period of time.  If you find a wobbly drop shadow, please feel free to fix it with a PR!)
+
+Our four basic shapes are circle, square, and two kinds of oblong (portrait and landscape).  When you want to make a new icon, copy the svg for an existing one and re-use the basic shape.
+
+### The golden rule
+
+The "golden rule" of contributing icons is to draw as little as you can get away with!
+
+Think about what your icon needs to show.  If we already have a similar design, copy it and modify it, rather than making an icon from scratch.
+
+For a real example of this, compare the generic documents app, which has been part of the theme for ages:
+
+![Yaru documents icon](https://raw.githubusercontent.com/ubuntu/yaru/257537c17db6e1539f4218371671f12ba00ddad9/icons/src/fullcolor/apps/documents-app.svg)
+
+...with the more recent Evince icon, which was adapted from it:
+
+![Yaru Evince icon](https://raw.githubusercontent.com/ubuntu/yaru/257537c17db6e1539f4218371671f12ba00ddad9/icons/src/fullcolor/apps/evince.svg)
+
+When you need a particular element for your icon, see if it already exists somewhere in Yaru.  For instance: if you need a pencil, copy the pencil from [this icon](https://github.com/ubuntu/yaru/blob/master/icons/src/fullcolor/apps/accessories-text-editor.svg).  There are several ways to draw a pencil, so we want to make sure there's some consistency in the theme.
+
+### Colour
+
+Wherever possible, we try to use [the same palette as Suru icon set](https://snwh.org/suru/guidelines).
+
+Gradients should start and end with a Suru shade.  To avoid gradients that are too dramatic, the two colours should normally be a) next to each other on the Suru colour grid and taken b) from the same column.  If in doubt, reuse gradients that already appear in a Yaru icon.
+
+Not all tones have to come from the Suru palette.  For instance: the Suru greys are quite warm.  If you need a cooler grey, you can copy the gradient from [the device icons](https://github.com/ubuntu/yaru/blob/master/icons/src/fullcolor/devices/drive-harddisk.svg).
+
 **Couple of tips for "maximum Yaru" ( = consistency):**
 
 - See if there's an existing icon with a backplate that has the right proportions (in the example of a game-controller the keyboard icon is probably closest)
