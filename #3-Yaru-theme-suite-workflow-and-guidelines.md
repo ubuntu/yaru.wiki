@@ -36,6 +36,8 @@ and to the [$_circ_button_padding](https://github.com/ubuntu/yaru/blob/master/gt
 $_circ_btn_pad: if($_sizevariant=='default', 4px, 2px 6px);
 ```
 
+and keep [THIS line](https://github.com/ubuntu/yaru/blob/master/gtk/src/default/gtk-3.20/_common.scss#L1622) commented so we keep the evenly darkened borders for pressed buttons in the headerbar!
+
 5. Do NOT change our _colors.scss file at all
 
 6. Do NOT change our _drawing.scss file at all
