@@ -42,7 +42,7 @@ All of the changes are made with the least possible "diff" from upstream and res
 - Do not overwrite Gtk App developers styling classes - i.e. if the app developer wants to use the .flat style class, do not make it look like a regular button and vice versa
 - Do not change the hierarchy of elements as this might cause bugs
 
-Here are three recommendations to achieve this:
+Here are three recommendations to achieve this for the Gtk theme:
 1. Do **not** touch `_common.scss` after we merged upstream changes into our code except the [smaller border-radius](https://github.com/ubuntu/yaru/blob/master/gtk/src/default/gtk-3.20/_common.scss#L9).
 2. Try to avoid changes to `_drawing.scss` after we merged upstream changes into it
 3. If we want to diverge from upstream, either because our palette (orange ;)) does not work in a certain place, or we disagree heavily with a design, we put this into `_tweaks.scss`
