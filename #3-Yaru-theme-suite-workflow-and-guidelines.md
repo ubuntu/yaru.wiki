@@ -13,7 +13,7 @@ The current upstream Gtk Theme consists of the following SCSS source files, whic
 
 ### The upstream GNOME Shell theme
 
-The current upstream gnome-shell theme consists of [_colors.scs](https://github.com/ubuntu/yaru/blob/master/gnome-shell/src/gnome-shell-sass/_colors.scss) which includes the upstream palette and all global colours for the theme, [_common.scss](https://github.com/ubuntu/yaru/blob/master/gnome-shell/src/gnome-shell-sass/_common.scss) which contains either the styling of widgets or links to a different file in ./widgets, [_drawing.scss](https://github.com/ubuntu/yaru/blob/master/gnome-shell/src/gnome-shell-sass/_drawing.scss) which contains the mixins and a lot of widget SCSS files in the [widgets subdirectory](https://github.com/ubuntu/yaru/tree/master/gnome-shell/src/gnome-shell-sass/widgets).
+The current upstream gnome-shell theme consists of [_colors.scs](https://github.com/ubuntu/yaru/blob/master/gnome-shell/src/gnome-shell-sass/_colors.scss) which includes the upstream palette and all global colours for the theme, [_common.scss](https://github.com/ubuntu/yaru/blob/master/gnome-shell/src/gnome-shell-sass/_common.scss) which contains either the styling of widgets or links other styling classes, [_drawing.scss](https://github.com/ubuntu/yaru/blob/master/gnome-shell/src/gnome-shell-sass/_drawing.scss) which contains the mixins and a lot of widget SCSS files in the [widgets subdirectory](https://github.com/ubuntu/yaru/tree/master/gnome-shell/src/gnome-shell-sass/widgets).
 
 ## How to digest upstream changes to the themes but keep Yaru changes
 
