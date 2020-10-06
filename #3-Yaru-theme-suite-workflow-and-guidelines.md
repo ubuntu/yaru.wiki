@@ -33,6 +33,7 @@ Current differences in the Yaru Gtk theme from upstream:
 - we removed the gradients for buttons and the headerbar and text shadows everywhere
 - we use a slightly different shadow for buttons
 - we increased the contrast of buttons by lightening them up by about 4%
+- we use a $focus_border_color for the outline/focus ring everywhere - upstream has this in Gtk4 but is currently not sure to merge this back into the gtk3-24 branch
 - we use another SCSS file `_headbar.scss` for the current default theme (light window + dark headerbar) - currently it is not possible to make this happen with the upstream theme files alone
 - we use _apps.scss for all app specific changes, because gtk apps sometimes apply styling only if the global theme is Adwaita
 - we use _tweaks.scss for all changes on top of upstream, so if something goes wrong, we know where our changes are, and where the upstream changes are
