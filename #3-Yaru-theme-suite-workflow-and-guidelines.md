@@ -43,8 +43,8 @@ All of the changes are made with the least possible "diff" from upstream and res
 
 Here are three basic rules to achieve this:
 
-1) Do **not** touch _common.scss after we merged upstream changes into our code except the [rounding](https://github.com/ubuntu/yaru/blob/master/gtk/src/default/gtk-3.20/_common.scss#L9) and [sizing](https://github.com/ubuntu/yaru/blob/master/gtk/src/default/gtk-3.20/_common.scss#L14) metrics  at the top (we are slimmer and less round)
-2) Try to avoid changes to _drawing.scss - if not really necessary just do not change it at all, because it can affect dozens of places in _common.scss, currently we are different from upstream in about 15 lines 
+1) Do **not** touch _common.scss after we merged upstream changes into our code except the [smaller border-radius](https://github.com/ubuntu/yaru/blob/master/gtk/src/default/gtk-3.20/_common.scss#L9).
+2) Try to avoid changes to _drawing.scss - if not really necessary just do not change it at all, because it can affect dozens of places in _common.scss, currently we are different from upstream in about 15 lines.
 3) Play with the following colors in _color.scss as the rest of the colors descents from those accordingly:
 ```
 $base_color
