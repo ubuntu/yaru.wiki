@@ -15,26 +15,28 @@ The current upstream Gtk Theme consists of the following SCSS source files, whic
 
 The current upstream gnome-shell theme consists of [_colors.scs](https://github.com/ubuntu/yaru/blob/master/gnome-shell/src/gnome-shell-sass/_colors.scss) which includes the upstream palette and all global colours for the theme, [_common.scss](https://github.com/ubuntu/yaru/blob/master/gnome-shell/src/gnome-shell-sass/_common.scss) which contains either the styling of widgets or links to a different file in ./widgets, [_drawing.scss](https://github.com/ubuntu/yaru/blob/master/gnome-shell/src/gnome-shell-sass/_drawing.scss) which contains the mixins and a lot of widget SCSS files in the [widgets subdirectory](https://github.com/ubuntu/yaru/tree/master/gnome-shell/src/gnome-shell-sass/widgets).
 
-## Auto-updates of upstream changes - How to process them without removing our colors and differences
+## How to digest upstream changes to the themes but keep Yaru changes
 
 1. Latest changes in the upstream themes are tracked via GitHub Actions which create pull requests when upstream has new changes, to merge them into the dedicated upstream directories for [gtk](https://github.com/ubuntu/yaru/tree/master/gtk/upstream/gtk%2B3.0/Adwaita) and [gnome-shell](https://github.com/ubuntu/yaru/tree/master/gnome-shell/upstream).
 2. Because we have small differences from upstream we can not just copy paste the changes into the [gtk](https://github.com/ubuntu/yaru/tree/master/gtk/src/default/gtk-3.20) and [gnome-shell](https://github.com/ubuntu/yaru/tree/master/gnome-shell/src) directories. Thus we need to create separate branches based on the branches GitHub action uses: upstream-gtk-update for an update to **our** Gtk theme and upstream-gnome-shell-update for an update to **our** gnome shell theme.
-3. For an update to the gtk theme we then copy the _common.scss file from the [gtk upstream directory](https://github.com/ubuntu/yaru/tree/master/gtk/upstream/gtk%2B3.0/Adwaita) into our [gtk src directory](https://github.com/ubuntu/yaru/tree/master/gtk/src/default/gtk-3.20).
-4. Now we need to keep the changes which are marked with a "Yaru change: ..." comment and accept all other changes from upstream.
+3. For an update to the gtk theme we then copy all scss files from the [gtk upstream directory](https://github.com/ubuntu/yaru/tree/master/gtk/upstream/gtk%2B3.0/Adwaita) into our [gtk src directory](https://github.com/ubuntu/yaru/tree/master/gtk/src/default/gtk-3.20).
+4. Now we need to keep the changes which are marked with a **"Yaru change: ..."** comment and accept all other changes from upstream.
+5. Do NOT change our _colors.scss file at all, either upstream uses a new variable here
+6. For an update to our gnome shell theme we need to copy all SCSS files from `gnome-shell/upstream/gnome-shell-sass` into `gnome-shell/src/gnome-shell-sass`. Accept all changes from upstream, but keep all changes that are marked with a **"Yaru change: ..."** comment.
 
-5. Do NOT change our _colors.scss file at all
-
-7. For an update to our gnome shell theme we need to copy all SCSS files from `gnome-shell/upstream/gnome-shell-sass` into `gnome-shell/src/gnome-shell-sass`. Accept all changes from upstream, but keep all changes that are marked with a "Yaru change: ..." comment.
 
 ## Guidelines for further Gtk Theme changes
 
 There are certain details which we change in Yaru because we either found a styling mistake in the upstream code or because we simply disagree on a styling from upstream.
 
-Current differences in the Yaru Gtk theme from upstream(slimmer, more contrast, more origami):
-- we use the "compact" mode usable in the upstream _common.scss file which shrinks buttons, entries and the headerbar a little bit
+Current differences in the Yaru Gtk theme from upstream:
 - we removed the gradients, text shadow and the top highlights from _drawing.scss for buttons, check/radios and the headerbar
+- we increased the contrast of buttons by lightening them up by about 4%
 - we use another SCSS file (_headbar.scss) for a special color variant of the theme which uses light backgrounds and dark text except for the headerbar where a dark background and light text is used - currently it is not possible to make this happen with the upstream theme
+- we use _apps.scss for all app specific changes, because gtk apps sometimes apply styling only if the global theme is Adwaita
+- we use _tweaks.scss for all changes on top of upstream, so if something goes wrong, we know where our changes are, and where the upstream changes are
 
+**Important:**
 All of the changes are made with the least possible "diff" from upstream and responsibility in mind:
 
 - Do not overwrite Gtk App developers styling classes - i.e. if the app developer wants to use the .flat style class, do not make it look like a regular button and vice versa
@@ -43,33 +45,6 @@ All of the changes are made with the least possible "diff" from upstream and res
 
 Here are three basic rules to achieve this:
 
-1) Do **not** touch _common.scss after we merged upstream changes into our code except the [smaller border-radius](https://github.com/ubuntu/yaru/blob/master/gtk/src/default/gtk-3.20/_common.scss#L9).
-2) Try to avoid changes to _drawing.scss - if not really necessary just do not change it at all, because it can affect dozens of places in _common.scss, currently we are different from upstream in about 15 lines.
-3) Play with the following colors in _color.scss as the rest of the colors descents from those accordingly:
-```
-$base_color
-$text_color
-$bg_color
-$fg_color
-
-$selected_fg_color
-$selected_bg_color
-```
-For widgets like suggested action buttons, switches, sliders and the headerbar we can also control the colors:
-``` 
-//special cased widget colors
-$suggested_bg_color
-$suggested_border_color
-$progress_bg_color
-$progress_border_color
-$checkradio_bg_color
-$checkradio_fg_color
-$switch_bg_color
-$switch_border_color
-$focus_border_color
-// Headerbar bg colors for the "mixed" theme
-$headerbar_bg_color
-$headerbar_fg_color
-``` 
-
-The upstream theme is so "smart" that it changes the whole theme according to the 4 colors at the top. This is a big benefit of using the upstream theme.
+1. Do **not** touch `_common.scss` after we merged upstream changes into our code except the [smaller border-radius](https://github.com/ubuntu/yaru/blob/master/gtk/src/default/gtk-3.20/_common.scss#L9).
+2. Try to avoid changes to `_drawing.scss` after we merged upstream changes into it
+3. If we want to diverge from upstream, either because our palette (orange ;)) does not work in a certain place, or we disagree heavily with a design, we put this into `_tweaks.scss`
